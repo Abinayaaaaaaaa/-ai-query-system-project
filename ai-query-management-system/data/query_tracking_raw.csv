@@ -1,0 +1,851 @@
+Query_ID,Created_Date,Created_Time,Customer_Segment,Channel,Category,Priority,Bot_Attempted,Escalated_To_Agent,Assigned_Agent_ID,Assigned_Agent_Name,Status,Resolution_Type,Resolution_Time_Hours,SLA_Target_Hours,SLA_Met,CSAT_Score,Resolved_Date
+QRY-1001,2025-11-24,09:01,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.13,48,Yes,5.0,2025-11-24
+QRY-1002,2025-09-16,17:01,Returning Customer,Email,Escalation - Unresolved by Bot,Low,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,48,No,,
+QRY-1003,2025-03-23,19:27,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A001,Riya Sharma,In Progress,Unresolved,,48,No,,
+QRY-1004,2025-01-23,19:29,New Customer,Phone,Escalation - Unresolved by Bot,Low,No,No,A003,Megha Iyer,Escalated,Pending Customer Response,,48,No,,
+QRY-1005,2025-10-23,11:45,New Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,39.19,48,Yes,4.0,2025-10-25
+QRY-1006,2025-08-21,18:53,Returning Customer,Chatbot,Technical Bug,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,31.33,48,Yes,5.0,2025-08-23
+QRY-1007,2025-03-25,15:24,Returning Customer,Email,Refund Request,Critical,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),2.67,4,Yes,5.0,2025-03-25
+QRY-1008,2025-01-17,20:20,Premium/VIP,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,31.6,48,Yes,5.0,2025-01-19
+QRY-1009,2025-05-16,10:15,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,Yes,A005,Divya Nair,Reopened,Unresolved,,24,No,,
+QRY-1010,2025-02-16,20:03,Returning Customer,Chatbot,Login/Account Access,Low,Yes,Yes,A005,Divya Nair,Reopened,Unresolved,,48,No,,
+QRY-1011,2025-10-11,08:43,New Customer,Email,Login/Account Access,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),9.28,24,Yes,4.0,2025-10-11
+QRY-1012,2025-01-02,19:56,Returning Customer,Live Chat,Refund Request,Critical,Yes,No,N/A,N/A,Closed,Resolved by Bot,1.41,4,Yes,4.0,2025-01-02
+QRY-1013,2025-03-24,16:49,Returning Customer,Email,Escalation - Unresolved by Bot,High,No,No,A001,Riya Sharma,In Progress,Unresolved,,8,No,,
+QRY-1014,2025-05-03,08:15,New Customer,Email,Login/Account Access,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),12.62,48,Yes,4.0,2025-05-03
+QRY-1015,2025-10-09,10:16,New Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.57,8,Yes,3.0,2025-10-09
+QRY-1016,2025-07-11,15:57,New Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.14,24,Yes,5.0,2025-07-12
+QRY-1017,2025-02-06,19:40,Premium/VIP,Phone,Billing Issue,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),18.03,48,Yes,3.0,2025-02-07
+QRY-1018,2025-10-20,17:30,New Customer,Live Chat,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,4.15,8,Yes,4.0,2025-10-20
+QRY-1019,2025-01-28,18:41,Returning Customer,Live Chat,Login/Account Access,Low,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),17.85,48,Yes,3.0,2025-01-29
+QRY-1020,2025-05-08,09:28,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1021,2025-07-28,15:30,New Customer,Phone,Order Status,High,No,No,A001,Riya Sharma,In Progress,Unresolved,,8,No,,
+QRY-1022,2025-05-27,14:44,New Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),14.43,24,Yes,4.0,2025-05-28
+QRY-1023,2025-06-10,08:03,New Customer,Phone,General Inquiry,Medium,Yes,Yes,A005,Divya Nair,Closed,Resolved by Agent (After Bot Handoff),17.71,24,Yes,4.0,2025-06-11
+QRY-1024,2025-10-19,11:37,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,8.69,24,Yes,5.0,2025-10-19
+QRY-1025,2025-06-10,11:16,Returning Customer,Email,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,28.27,48,Yes,3.0,2025-06-11
+QRY-1026,2025-03-09,13:56,New Customer,Chatbot,Login/Account Access,High,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,8,No,,
+QRY-1027,2025-12-08,16:19,New Customer,Chatbot,Login/Account Access,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.72,8,Yes,4.0,2025-12-08
+QRY-1028,2025-04-18,19:21,Returning Customer,Phone,Order Status,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),19.23,24,Yes,4.0,2025-04-19
+QRY-1029,2025-01-02,13:49,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.1,24,Yes,4.0,2025-01-03
+QRY-1030,2025-12-20,10:34,New Customer,Email,Billing Issue,High,Yes,Yes,A002,Karthik Rao,Reopened,Pending Customer Response,,8,No,,
+QRY-1031,2025-07-03,11:43,Returning Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1032,2025-05-02,10:51,Returning Customer,Chatbot,Bot Misunderstanding,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,4.56,8,Yes,4.0,2025-05-02
+QRY-1033,2025-03-23,20:44,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.29,24,Yes,4.0,2025-03-24
+QRY-1034,2025-04-27,11:01,New Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,13.17,24,Yes,5.0,2025-04-28
+QRY-1035,2025-01-15,09:56,New Customer,Social Media,Refund Request,Low,No,No,A001,Riya Sharma,In Progress,Unresolved,,48,No,,
+QRY-1036,2025-11-07,16:07,New Customer,Chatbot,Feature Request,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),11.26,8,No,2.0,2025-11-08
+QRY-1037,2025-12-10,11:23,Returning Customer,Live Chat,Feature Request,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1038,2025-09-17,12:42,Returning Customer,Live Chat,Feature Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,41.85,48,Yes,5.0,2025-09-19
+QRY-1039,2025-06-04,14:35,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,24.74,48,Yes,4.0,2025-06-05
+QRY-1040,2025-04-20,16:30,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1041,2025-04-26,20:12,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,39.9,48,Yes,4.0,2025-04-28
+QRY-1042,2025-07-24,11:09,Premium/VIP,Phone,Billing Issue,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.61,8,Yes,4.0,2025-07-24
+QRY-1043,2025-10-13,11:58,Returning Customer,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1044,2025-11-10,19:57,Returning Customer,Phone,Escalation - Unresolved by Bot,Medium,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),12.54,24,Yes,4.0,2025-11-11
+QRY-1045,2025-09-24,15:40,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,40.15,48,Yes,5.0,2025-09-26
+QRY-1046,2025-03-19,11:24,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1047,2025-10-27,19:01,New Customer,Phone,Feature Request,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),21.16,24,Yes,4.0,2025-10-28
+QRY-1048,2025-11-05,11:31,Returning Customer,Email,Order Status,Low,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),22.56,48,Yes,3.0,2025-11-06
+QRY-1049,2025-08-28,10:39,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A001,Riya Sharma,Escalated,Pending Customer Response,,48,No,,
+QRY-1050,2025-04-04,08:16,Returning Customer,Email,Feature Request,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1051,2025-01-10,19:34,Returning Customer,Chatbot,Billing Issue,Critical,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),3.68,4,Yes,4.0,2025-01-10
+QRY-1052,2025-05-03,10:30,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),17.93,24,Yes,3.0,2025-05-04
+QRY-1053,2025-02-28,20:52,New Customer,Chatbot,Bot Misunderstanding,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,3.05,4,Yes,5.0,2025-02-28
+QRY-1054,2025-10-31,19:53,Premium/VIP,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,36.66,48,Yes,4.0,2025-11-02
+QRY-1055,2025-01-22,13:34,Returning Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.8,24,Yes,5.0,2025-01-23
+QRY-1056,2025-08-24,19:09,Returning Customer,Email,Feature Request,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),27.37,48,Yes,4.0,2025-08-25
+QRY-1057,2025-08-12,19:37,Premium/VIP,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.78,48,Yes,4.0,2025-08-13
+QRY-1058,2025-01-15,15:54,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A003,Megha Iyer,Escalated,Pending Customer Response,,48,No,,
+QRY-1059,2025-10-12,08:33,Returning Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,31.25,48,Yes,4.0,2025-10-13
+QRY-1060,2025-01-09,09:18,Returning Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.56,24,Yes,4.0,2025-01-09
+QRY-1061,2025-12-26,15:17,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,42.23,48,Yes,4.0,2025-12-28
+QRY-1062,2025-04-09,11:47,Returning Customer,Email,General Inquiry,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),17.99,48,Yes,4.0,2025-04-10
+QRY-1063,2025-10-01,10:17,Returning Customer,Email,Billing Issue,Critical,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),2.63,4,Yes,4.0,2025-10-01
+QRY-1064,2025-01-07,17:18,Premium/VIP,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1065,2025-09-09,09:36,Premium/VIP,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1066,2025-09-25,14:28,Returning Customer,Email,General Inquiry,Low,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),29.95,48,Yes,5.0,2025-09-26
+QRY-1067,2025-04-19,12:42,New Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,32.82,48,Yes,4.0,2025-04-20
+QRY-1068,2025-01-17,11:18,Returning Customer,Email,Refund Request,Medium,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),15.25,24,Yes,5.0,2025-01-18
+QRY-1069,2025-10-06,11:41,New Customer,Live Chat,Bot Misunderstanding,High,Yes,No,N/A,N/A,In Progress,Unresolved,,8,No,,
+QRY-1070,2025-08-13,09:29,Returning Customer,Phone,Refund Request,Medium,No,No,A004,Sanjay Verma,Escalated,Pending Customer Response,,24,No,,
+QRY-1071,2025-06-15,17:16,Returning Customer,Social Media,Billing Issue,Low,No,No,A005,Divya Nair,In Progress,Unresolved,,48,No,,
+QRY-1072,2025-10-23,08:48,Premium/VIP,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1073,2025-08-29,13:26,New Customer,Chatbot,Technical Bug,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1074,2025-10-09,08:29,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,37.7,48,Yes,4.0,2025-10-10
+QRY-1075,2025-10-05,15:26,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.86,48,Yes,5.0,2025-10-06
+QRY-1076,2025-12-24,15:07,New Customer,Email,Billing Issue,Critical,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),0.64,4,Yes,5.0,2025-12-24
+QRY-1077,2025-04-26,09:29,Premium/VIP,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1078,2025-05-05,15:35,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A002,Karthik Rao,In Progress,Unresolved,,24,No,,
+QRY-1079,2025-06-24,20:32,New Customer,Chatbot,Refund Request,High,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,8,No,,
+QRY-1080,2025-08-17,16:30,Returning Customer,Live Chat,Technical Bug,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,43.31,48,Yes,3.0,2025-08-19
+QRY-1081,2025-07-30,08:20,Returning Customer,Live Chat,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,15.74,24,Yes,5.0,2025-07-31
+QRY-1082,2025-01-19,10:32,Returning Customer,Phone,Technical Bug,High,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),1.71,8,Yes,5.0,2025-01-19
+QRY-1083,2025-02-08,15:50,Returning Customer,Live Chat,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,38.94,48,Yes,3.0,2025-02-10
+QRY-1084,2025-06-12,18:45,New Customer,Chatbot,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,3.67,8,Yes,5.0,2025-06-12
+QRY-1085,2025-11-21,19:55,Premium/VIP,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.01,24,Yes,5.0,2025-11-22
+QRY-1086,2025-08-09,10:15,New Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),22.68,24,Yes,4.0,2025-08-10
+QRY-1087,2025-03-15,11:29,Premium/VIP,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.2,24,Yes,5.0,2025-03-16
+QRY-1088,2025-08-15,13:37,New Customer,Chatbot,Refund Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),13.92,24,Yes,4.0,2025-08-16
+QRY-1089,2025-10-22,12:44,Returning Customer,Live Chat,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,32.69,48,Yes,5.0,2025-10-23
+QRY-1090,2025-01-26,17:47,Returning Customer,Phone,General Inquiry,High,No,No,A002,Karthik Rao,Closed,Resolved by Agent (Direct),4.14,8,Yes,3.0,2025-01-26
+QRY-1091,2025-12-04,18:53,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),4.6,24,Yes,3.0,2025-12-04
+QRY-1092,2025-03-09,09:58,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.17,48,Yes,4.0,2025-03-10
+QRY-1093,2025-09-04,20:18,New Customer,Email,Technical Bug,High,No,No,A002,Karthik Rao,Reopened,Unresolved,,8,No,,
+QRY-1094,2025-02-16,20:25,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1095,2025-02-25,18:14,Returning Customer,Phone,General Inquiry,Low,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,48,No,,
+QRY-1096,2025-06-04,18:26,Returning Customer,Phone,Login/Account Access,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),30.35,48,Yes,4.0,2025-06-06
+QRY-1097,2025-07-09,18:47,New Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,19.01,24,Yes,5.0,2025-07-10
+QRY-1098,2025-12-20,13:13,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,20.23,24,Yes,4.0,2025-12-21
+QRY-1099,2025-02-01,14:17,Returning Customer,Phone,Order Status,Critical,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),2.33,4,Yes,5.0,2025-02-01
+QRY-1100,2025-05-05,10:50,New Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1101,2025-05-22,10:08,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A001,Riya Sharma,In Progress,Unresolved,,48,No,,
+QRY-1102,2025-01-09,10:16,New Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,36.01,48,Yes,4.0,2025-01-10
+QRY-1103,2025-02-25,15:32,Returning Customer,Chatbot,Order Status,High,Yes,Yes,A006,Arjun Mehta,Reopened,Pending Customer Response,,8,No,,
+QRY-1104,2025-09-03,14:27,New Customer,Phone,Login/Account Access,Medium,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),6.67,24,Yes,4.0,2025-09-03
+QRY-1105,2025-12-31,13:24,Returning Customer,Email,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,39.6,48,Yes,4.0,2026-01-02
+QRY-1106,2025-04-21,14:28,Returning Customer,Live Chat,Order Status,Medium,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),14.68,24,Yes,3.0,2025-04-22
+QRY-1107,2025-08-31,09:05,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,29.11,48,Yes,4.0,2025-09-01
+QRY-1108,2025-06-18,18:07,Returning Customer,Live Chat,Feature Request,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),12.18,24,Yes,4.0,2025-06-19
+QRY-1109,2025-03-21,18:30,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,8,No,,
+QRY-1110,2025-11-08,18:53,Returning Customer,Chatbot,Refund Request,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),17.53,48,Yes,4.0,2025-11-09
+QRY-1111,2025-12-03,14:04,New Customer,Social Media,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,10.14,24,Yes,4.0,2025-12-04
+QRY-1112,2025-10-18,17:05,New Customer,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,31.83,48,Yes,3.0,2025-10-20
+QRY-1113,2025-08-15,14:17,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.87,8,Yes,4.0,2025-08-15
+QRY-1114,2025-11-03,08:00,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.32,48,Yes,5.0,2025-11-03
+QRY-1115,2025-08-09,10:08,Returning Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1116,2025-01-22,14:01,Returning Customer,Phone,General Inquiry,High,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),6.21,8,Yes,3.0,2025-01-22
+QRY-1117,2025-03-29,20:39,New Customer,Phone,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.37,8,Yes,5.0,2025-03-30
+QRY-1118,2025-06-08,19:21,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1119,2025-11-27,10:15,Returning Customer,Chatbot,Login/Account Access,Low,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),45.25,48,Yes,3.0,2025-11-29
+QRY-1120,2025-10-24,15:43,New Customer,Email,Technical Bug,High,No,No,A001,Riya Sharma,In Progress,Pending Customer Response,,8,No,,
+QRY-1121,2025-06-30,16:04,Returning Customer,Chatbot,Refund Request,Medium,Yes,Yes,A003,Megha Iyer,Escalated,Pending Customer Response,,24,No,,
+QRY-1122,2025-11-11,17:32,Returning Customer,Email,Feature Request,Medium,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),18.58,24,Yes,4.0,2025-11-12
+QRY-1123,2025-06-14,17:30,New Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,11.04,48,Yes,5.0,2025-06-15
+QRY-1124,2025-08-13,16:33,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),4.94,24,Yes,4.0,2025-08-13
+QRY-1125,2025-06-21,09:21,New Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.85,24,Yes,5.0,2025-06-22
+QRY-1126,2025-06-29,12:41,New Customer,Live Chat,Feature Request,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1127,2025-11-27,18:27,New Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),20.79,24,Yes,4.0,2025-11-28
+QRY-1128,2025-03-12,10:04,Returning Customer,Chatbot,Refund Request,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.87,8,Yes,4.0,2025-03-12
+QRY-1129,2025-07-12,10:10,Returning Customer,Live Chat,Bot Misunderstanding,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.91,8,Yes,4.0,2025-07-12
+QRY-1130,2025-05-02,15:39,New Customer,Live Chat,Refund Request,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),10.42,8,No,3.0,2025-05-03
+QRY-1131,2025-10-20,15:29,Returning Customer,Email,Refund Request,High,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),7.37,8,Yes,4.0,2025-10-20
+QRY-1132,2025-05-09,08:41,New Customer,Email,General Inquiry,High,No,No,A005,Divya Nair,In Progress,Unresolved,,8,No,,
+QRY-1133,2025-08-19,16:09,Returning Customer,Phone,Feature Request,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),22.94,48,Yes,4.0,2025-08-20
+QRY-1134,2025-02-11,13:14,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.95,48,Yes,5.0,2025-02-12
+QRY-1135,2025-08-30,19:53,Returning Customer,Email,Bot Misunderstanding,High,Yes,Yes,A001,Riya Sharma,Escalated,Pending Customer Response,,8,No,,
+QRY-1136,2025-11-08,16:27,New Customer,Chatbot,Login/Account Access,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),10.32,8,No,4.0,2025-11-09
+QRY-1137,2025-11-02,16:01,New Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.33,24,Yes,5.0,2025-11-03
+QRY-1138,2025-12-07,18:05,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.97,4,Yes,4.0,2025-12-07
+QRY-1139,2025-07-18,13:16,New Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,17.89,24,Yes,4.0,2025-07-19
+QRY-1140,2025-06-20,10:02,New Customer,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,16.52,24,Yes,4.0,2025-06-21
+QRY-1141,2025-08-23,08:18,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,43.61,48,Yes,4.0,2025-08-25
+QRY-1142,2025-05-10,08:48,New Customer,Phone,Order Status,Low,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),12.48,48,Yes,5.0,2025-05-10
+QRY-1143,2025-07-17,13:11,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,17.09,24,Yes,3.0,2025-07-18
+QRY-1144,2025-11-05,10:34,Returning Customer,Chatbot,Refund Request,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),36.84,48,Yes,3.0,2025-11-06
+QRY-1145,2025-06-30,17:27,New Customer,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1146,2025-01-16,10:54,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,42.18,48,Yes,4.0,2025-01-18
+QRY-1147,2025-03-20,18:28,Returning Customer,Live Chat,Technical Bug,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),12.66,24,Yes,4.0,2025-03-21
+QRY-1148,2025-04-06,15:33,Returning Customer,Chatbot,Feature Request,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),11.77,8,No,3.0,2025-04-07
+QRY-1149,2025-09-09,11:07,Premium/VIP,Email,Bot Misunderstanding,High,No,No,A004,Sanjay Verma,Reopened,Unresolved,,8,No,,
+QRY-1150,2025-12-08,13:45,New Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,20.69,24,Yes,4.0,2025-12-09
+QRY-1151,2025-03-04,11:50,Returning Customer,Email,Bot Misunderstanding,Low,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),36.93,48,Yes,3.0,2025-03-06
+QRY-1152,2025-11-10,09:04,Returning Customer,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.82,24,Yes,5.0,2025-11-11
+QRY-1153,2025-08-19,15:43,Returning Customer,Phone,Escalation - Unresolved by Bot,Low,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),35.64,48,Yes,4.0,2025-08-21
+QRY-1154,2025-09-15,08:53,New Customer,Chatbot,Login/Account Access,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),24.05,24,No,3.0,2025-09-16
+QRY-1155,2025-04-11,18:35,Returning Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,29.31,48,Yes,4.0,2025-04-12
+QRY-1156,2025-03-29,18:39,Returning Customer,Email,Technical Bug,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.15,8,Yes,4.0,2025-03-30
+QRY-1157,2025-11-13,18:01,Returning Customer,Email,General Inquiry,High,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),7.39,8,Yes,5.0,2025-11-14
+QRY-1158,2025-06-02,15:04,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,19.25,48,Yes,4.0,2025-06-03
+QRY-1159,2025-07-24,10:48,New Customer,Chatbot,Technical Bug,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),11.46,24,Yes,2.0,2025-07-24
+QRY-1160,2025-05-29,14:55,New Customer,Phone,Feature Request,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),33.96,48,Yes,5.0,2025-05-31
+QRY-1161,2025-08-28,15:56,Returning Customer,Chatbot,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.87,24,Yes,5.0,2025-08-28
+QRY-1162,2025-01-26,12:31,New Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1163,2025-01-24,14:03,New Customer,Email,Escalation - Unresolved by Bot,Low,No,No,A005,Divya Nair,In Progress,Pending Customer Response,,48,No,,
+QRY-1164,2025-03-07,09:25,Premium/VIP,Chatbot,Technical Bug,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),8.27,8,No,3.0,2025-03-07
+QRY-1165,2025-06-20,20:30,Returning Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),9.73,24,Yes,4.0,2025-06-21
+QRY-1166,2025-11-12,19:53,Returning Customer,Email,Refund Request,Medium,No,No,A004,Sanjay Verma,In Progress,Unresolved,,24,No,,
+QRY-1167,2025-06-19,18:07,Returning Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.74,24,Yes,3.0,2025-06-20
+QRY-1168,2025-10-24,17:14,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1169,2025-01-17,17:44,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1170,2025-02-01,19:08,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),45.44,48,Yes,2.0,2025-02-03
+QRY-1171,2025-09-30,13:34,Returning Customer,Phone,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.23,24,Yes,4.0,2025-10-01
+QRY-1172,2025-06-02,20:18,Returning Customer,Email,Order Status,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),18.32,24,Yes,5.0,2025-06-03
+QRY-1173,2025-03-04,17:43,Returning Customer,Social Media,Escalation - Unresolved by Bot,Medium,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),19.85,24,Yes,3.0,2025-03-05
+QRY-1174,2025-09-03,11:12,New Customer,Email,Escalation - Unresolved by Bot,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),29.13,48,Yes,4.0,2025-09-04
+QRY-1175,2025-12-09,16:14,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,48,No,,
+QRY-1176,2025-07-28,18:59,Premium/VIP,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1177,2025-10-01,19:46,Premium/VIP,Chatbot,Billing Issue,High,Yes,No,N/A,N/A,In Progress,Unresolved,,8,No,,
+QRY-1178,2025-04-06,19:55,Returning Customer,Chatbot,Refund Request,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,4.01,8,Yes,4.0,2025-04-06
+QRY-1179,2025-03-10,16:29,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,33.87,48,Yes,4.0,2025-03-12
+QRY-1180,2025-06-22,20:18,Premium/VIP,Phone,Order Status,Low,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),11.12,48,Yes,4.0,2025-06-23
+QRY-1181,2025-06-15,11:00,New Customer,Chatbot,Refund Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),20.01,24,Yes,4.0,2025-06-16
+QRY-1182,2025-12-01,13:44,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1183,2025-06-09,19:07,Premium/VIP,Chatbot,Refund Request,Medium,Yes,Yes,A004,Sanjay Verma,Closed,Resolved by Agent (After Bot Handoff),20.46,24,Yes,3.0,2025-06-10
+QRY-1184,2025-08-30,20:34,Returning Customer,Live Chat,Order Status,High,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),8.4,8,No,3.0,2025-08-31
+QRY-1185,2025-10-16,09:03,Returning Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),8.35,8,No,3.0,2025-10-16
+QRY-1186,2025-02-16,16:28,Returning Customer,Email,Billing Issue,Medium,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),16.11,24,Yes,5.0,2025-02-17
+QRY-1187,2025-01-12,14:16,New Customer,Email,Billing Issue,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),13.74,24,Yes,5.0,2025-01-13
+QRY-1188,2025-08-30,08:18,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Reopened,Unresolved,,48,No,,
+QRY-1189,2025-08-18,14:24,Returning Customer,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Reopened,Unresolved,,24,No,,
+QRY-1190,2025-09-28,10:46,Premium/VIP,Live Chat,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.52,8,Yes,3.0,2025-09-28
+QRY-1191,2025-04-28,11:29,Premium/VIP,Chatbot,Technical Bug,Low,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),34.77,48,Yes,5.0,2025-04-29
+QRY-1192,2025-05-04,11:04,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),7.8,24,Yes,3.0,2025-05-04
+QRY-1193,2025-10-04,11:48,New Customer,Social Media,Billing Issue,Low,No,No,A006,Arjun Mehta,In Progress,Unresolved,,48,No,,
+QRY-1194,2025-05-02,12:56,Returning Customer,Email,Bot Misunderstanding,Critical,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,4,No,,
+QRY-1195,2025-11-17,18:27,Premium/VIP,Social Media,Escalation - Unresolved by Bot,Medium,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),13.44,24,Yes,4.0,2025-11-18
+QRY-1196,2025-04-05,20:34,Premium/VIP,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,40.93,48,Yes,5.0,2025-04-07
+QRY-1197,2025-08-02,16:33,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,19.25,24,Yes,4.0,2025-08-03
+QRY-1198,2025-05-18,14:43,Returning Customer,Chatbot,Billing Issue,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,3.16,8,Yes,4.0,2025-05-18
+QRY-1199,2025-06-20,12:58,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,25.24,48,Yes,4.0,2025-06-21
+QRY-1200,2025-05-03,16:20,Returning Customer,Email,Refund Request,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),19.89,24,Yes,4.0,2025-05-04
+QRY-1201,2025-08-29,20:53,Returning Customer,Chatbot,Technical Bug,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.94,8,Yes,3.0,2025-08-30
+QRY-1202,2025-08-02,12:09,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,41.96,48,Yes,4.0,2025-08-04
+QRY-1203,2025-09-08,19:41,Returning Customer,Live Chat,General Inquiry,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1204,2025-10-05,18:03,Premium/VIP,Live Chat,Escalation - Unresolved by Bot,Low,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),11.23,48,Yes,3.0,2025-10-06
+QRY-1205,2025-03-19,08:13,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,15.87,24,Yes,4.0,2025-03-20
+QRY-1206,2025-09-30,16:26,Returning Customer,Live Chat,Billing Issue,Low,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),40.27,48,Yes,4.0,2025-10-02
+QRY-1207,2025-02-24,09:33,New Customer,Email,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.43,48,Yes,3.0,2025-02-25
+QRY-1208,2025-10-17,11:44,New Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.37,48,Yes,4.0,2025-10-17
+QRY-1209,2025-01-05,19:10,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1210,2025-01-22,11:13,Returning Customer,Phone,General Inquiry,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),28.29,48,Yes,4.0,2025-01-23
+QRY-1211,2025-06-11,08:13,Returning Customer,Live Chat,Bot Misunderstanding,High,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),8.66,8,No,4.0,2025-06-11
+QRY-1212,2025-10-04,13:24,New Customer,Live Chat,Bot Misunderstanding,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.99,8,Yes,3.0,2025-10-04
+QRY-1213,2025-02-08,13:38,Returning Customer,Chatbot,Feature Request,Critical,Yes,Yes,A004,Sanjay Verma,Escalated,Pending Customer Response,,4,No,,
+QRY-1214,2025-08-10,10:43,Returning Customer,Email,Feature Request,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1215,2025-07-19,13:23,Returning Customer,Phone,Login/Account Access,Low,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),26.52,48,Yes,3.0,2025-07-20
+QRY-1216,2025-02-15,13:35,Premium/VIP,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,10.98,24,Yes,4.0,2025-02-16
+QRY-1217,2025-10-14,11:36,New Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),16.25,48,Yes,4.0,2025-10-15
+QRY-1218,2025-02-09,13:16,Returning Customer,Email,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.08,24,Yes,5.0,2025-02-10
+QRY-1219,2025-11-14,14:51,Returning Customer,Chatbot,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.45,24,Yes,5.0,2025-11-14
+QRY-1220,2025-06-10,10:25,Returning Customer,Live Chat,Technical Bug,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,19.73,48,Yes,4.0,2025-06-11
+QRY-1221,2025-07-21,13:07,Returning Customer,Email,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,20.97,24,Yes,5.0,2025-07-22
+QRY-1222,2025-02-05,20:50,Returning Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1223,2025-08-18,17:30,Premium/VIP,Phone,Feature Request,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),18.23,24,Yes,3.0,2025-08-19
+QRY-1224,2025-10-02,17:40,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Reopened,Unresolved,,48,No,,
+QRY-1225,2025-06-19,20:27,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,32.76,48,Yes,4.0,2025-06-21
+QRY-1226,2025-12-14,17:44,Returning Customer,Social Media,Escalation - Unresolved by Bot,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),42.62,48,Yes,5.0,2025-12-16
+QRY-1227,2025-03-14,13:19,Returning Customer,Chatbot,Technical Bug,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),20.0,24,Yes,4.0,2025-03-15
+QRY-1228,2025-12-30,09:01,New Customer,Live Chat,Technical Bug,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),10.14,24,Yes,4.0,2025-12-30
+QRY-1229,2025-10-14,14:29,New Customer,Email,Order Status,High,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),1.81,8,Yes,5.0,2025-10-14
+QRY-1230,2025-07-19,08:45,Returning Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,36.78,48,Yes,5.0,2025-07-20
+QRY-1231,2025-07-07,13:12,Returning Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.99,48,Yes,5.0,2025-07-08
+QRY-1232,2025-08-23,17:11,Returning Customer,Email,Refund Request,High,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),5.92,8,Yes,4.0,2025-08-23
+QRY-1233,2025-09-19,14:26,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,24,No,,
+QRY-1234,2025-09-08,12:08,New Customer,Email,Bot Misunderstanding,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),25.45,48,Yes,4.0,2025-09-09
+QRY-1235,2025-12-01,15:26,Returning Customer,Live Chat,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.33,24,Yes,5.0,2025-12-02
+QRY-1236,2025-01-17,12:14,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.08,48,Yes,4.0,2025-01-18
+QRY-1237,2025-07-07,16:52,New Customer,Chatbot,Billing Issue,High,Yes,Yes,A004,Sanjay Verma,In Progress,Unresolved,,8,No,,
+QRY-1238,2025-01-17,15:16,Premium/VIP,Chatbot,Technical Bug,High,Yes,No,N/A,N/A,In Progress,Unresolved,,8,No,,
+QRY-1239,2025-12-30,17:40,New Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,28.52,48,Yes,3.0,2025-12-31
+QRY-1240,2025-11-02,16:10,Returning Customer,Chatbot,Technical Bug,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.43,4,Yes,5.0,2025-11-02
+QRY-1241,2025-01-31,12:55,New Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,17.71,24,Yes,4.0,2025-02-01
+QRY-1242,2025-09-08,10:36,New Customer,Chatbot,Refund Request,Medium,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),20.5,24,Yes,4.0,2025-09-09
+QRY-1243,2025-09-07,13:37,New Customer,Live Chat,Billing Issue,High,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,8,No,,
+QRY-1244,2025-10-01,14:13,Returning Customer,Email,Feature Request,High,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),5.76,8,Yes,4.0,2025-10-01
+QRY-1245,2025-09-06,20:21,Returning Customer,Email,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,23.89,48,Yes,5.0,2025-09-07
+QRY-1246,2025-12-19,10:56,New Customer,Phone,Refund Request,Low,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),10.97,48,Yes,4.0,2025-12-19
+QRY-1247,2025-11-29,10:03,Returning Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.67,24,Yes,4.0,2025-11-30
+QRY-1248,2025-04-26,16:43,Returning Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,25.2,48,Yes,4.0,2025-04-27
+QRY-1249,2025-02-15,19:51,New Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,35.11,48,Yes,5.0,2025-02-17
+QRY-1250,2025-09-29,17:00,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,15.09,24,Yes,4.0,2025-09-30
+QRY-1251,2025-04-22,09:57,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,19.32,48,Yes,4.0,2025-04-23
+QRY-1252,2025-10-11,17:38,Returning Customer,Live Chat,Refund Request,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,3.08,8,Yes,4.0,2025-10-11
+QRY-1253,2025-04-07,19:25,Returning Customer,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.03,24,Yes,3.0,2025-04-08
+QRY-1254,2025-01-07,13:59,Returning Customer,Phone,Technical Bug,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),14.22,48,Yes,4.0,2025-01-08
+QRY-1255,2025-02-07,08:37,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,30.63,48,Yes,3.0,2025-02-08
+QRY-1256,2025-02-12,18:34,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.54,24,Yes,5.0,2025-02-13
+QRY-1257,2025-06-17,14:37,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),14.1,48,Yes,3.0,2025-06-18
+QRY-1258,2025-06-08,18:47,Returning Customer,Live Chat,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,20.48,48,Yes,4.0,2025-06-09
+QRY-1259,2025-05-13,10:23,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A001,Riya Sharma,In Progress,Unresolved,,24,No,,
+QRY-1260,2025-09-26,09:16,New Customer,Email,Login/Account Access,Medium,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,24,No,,
+QRY-1261,2025-12-12,19:07,Premium/VIP,Chatbot,Order Status,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),15.49,24,Yes,5.0,2025-12-13
+QRY-1262,2025-01-19,16:51,Premium/VIP,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,10.8,48,Yes,5.0,2025-01-20
+QRY-1263,2025-09-15,18:57,Premium/VIP,Live Chat,Billing Issue,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),27.74,48,Yes,4.0,2025-09-16
+QRY-1264,2025-10-11,15:00,Returning Customer,Email,Technical Bug,Low,Yes,Yes,A005,Divya Nair,Reopened,Pending Customer Response,,48,No,,
+QRY-1265,2025-10-07,20:50,New Customer,Phone,Order Status,Low,No,No,A005,Divya Nair,Escalated,Pending Customer Response,,48,No,,
+QRY-1266,2025-06-21,08:48,New Customer,Live Chat,Feature Request,High,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,8,No,,
+QRY-1267,2025-12-31,12:05,Returning Customer,Phone,Billing Issue,High,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),4.9,8,Yes,4.0,2025-12-31
+QRY-1268,2025-10-25,09:32,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.36,24,Yes,4.0,2025-10-26
+QRY-1269,2025-07-21,19:53,New Customer,Chatbot,Technical Bug,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),38.73,48,Yes,4.0,2025-07-23
+QRY-1270,2025-02-24,10:28,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1271,2025-02-16,10:51,New Customer,Live Chat,Refund Request,High,Yes,Yes,A003,Megha Iyer,Reopened,Unresolved,,8,No,,
+QRY-1272,2025-09-20,08:43,New Customer,Social Media,Refund Request,Low,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),28.01,48,Yes,4.0,2025-09-21
+QRY-1273,2025-03-13,09:00,New Customer,Social Media,Billing Issue,High,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),6.14,8,Yes,4.0,2025-03-13
+QRY-1274,2025-10-26,17:16,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1275,2025-03-04,08:29,Returning Customer,Email,Billing Issue,Low,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),21.78,48,Yes,3.0,2025-03-05
+QRY-1276,2025-05-21,12:28,New Customer,Email,Bot Misunderstanding,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),39.78,48,Yes,5.0,2025-05-23
+QRY-1277,2025-02-14,12:24,Returning Customer,Email,Bot Misunderstanding,Medium,No,No,A002,Karthik Rao,In Progress,Unresolved,,24,No,,
+QRY-1278,2025-07-03,15:34,Returning Customer,Email,General Inquiry,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1279,2025-05-24,08:51,Premium/VIP,Live Chat,General Inquiry,Medium,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),18.82,24,Yes,4.0,2025-05-25
+QRY-1280,2025-01-29,20:14,Returning Customer,Live Chat,Feature Request,Medium,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),12.72,24,Yes,2.0,2025-01-30
+QRY-1281,2025-07-03,17:01,Returning Customer,Email,Technical Bug,High,No,No,A002,Karthik Rao,Reopened,Unresolved,,8,No,,
+QRY-1282,2025-03-31,15:02,New Customer,Email,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,15.25,48,Yes,4.0,2025-04-01
+QRY-1283,2025-06-15,08:01,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),21.29,24,Yes,3.0,2025-06-16
+QRY-1284,2025-12-06,14:37,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Reopened,Unresolved,,48,No,,
+QRY-1285,2025-03-31,19:35,New Customer,Email,Technical Bug,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),18.6,48,Yes,5.0,2025-04-01
+QRY-1286,2025-10-21,14:54,Returning Customer,Chatbot,Billing Issue,Low,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,48,No,,
+QRY-1287,2025-03-14,13:47,New Customer,Social Media,Login/Account Access,Low,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),32.12,48,Yes,4.0,2025-03-15
+QRY-1288,2025-06-21,15:00,Returning Customer,Live Chat,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.73,48,Yes,4.0,2025-06-22
+QRY-1289,2025-07-31,15:56,Returning Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.37,24,Yes,4.0,2025-08-01
+QRY-1290,2025-02-07,20:54,Premium/VIP,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,39.97,48,Yes,5.0,2025-02-09
+QRY-1291,2025-02-17,13:38,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.83,24,Yes,5.0,2025-02-17
+QRY-1292,2025-04-16,11:26,New Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),8.73,24,Yes,3.0,2025-04-16
+QRY-1293,2025-01-28,13:00,Returning Customer,Live Chat,Feature Request,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),11.93,48,Yes,3.0,2025-01-29
+QRY-1294,2025-05-30,09:30,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,31.11,48,Yes,4.0,2025-05-31
+QRY-1295,2025-04-06,15:02,Returning Customer,Chatbot,Refund Request,Medium,Yes,Yes,A005,Divya Nair,Closed,Resolved by Agent (After Bot Handoff),20.54,24,Yes,4.0,2025-04-07
+QRY-1296,2025-02-13,18:22,New Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.73,24,Yes,3.0,2025-02-14
+QRY-1297,2025-09-01,17:56,Premium/VIP,Chatbot,Order Status,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),17.28,24,Yes,3.0,2025-09-02
+QRY-1298,2025-10-20,18:39,New Customer,Live Chat,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,37.1,48,Yes,2.0,2025-10-22
+QRY-1299,2025-08-11,11:52,Premium/VIP,Chatbot,Bot Misunderstanding,High,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),8.61,8,No,4.0,2025-08-11
+QRY-1300,2025-05-22,16:29,Returning Customer,Email,Billing Issue,High,Yes,Yes,A004,Sanjay Verma,Closed,Resolved by Agent (After Bot Handoff),8.68,8,No,3.0,2025-05-23
+QRY-1301,2025-02-24,17:49,Premium/VIP,Phone,Login/Account Access,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.72,8,Yes,4.0,2025-02-24
+QRY-1302,2025-03-30,12:25,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.97,24,Yes,4.0,2025-03-30
+QRY-1303,2025-07-10,08:21,Premium/VIP,Live Chat,Refund Request,Low,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),42.28,48,Yes,2.0,2025-07-12
+QRY-1304,2025-08-15,20:52,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),43.88,48,Yes,3.0,2025-08-17
+QRY-1305,2025-07-11,08:32,Returning Customer,Live Chat,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.04,48,Yes,4.0,2025-07-11
+QRY-1306,2025-04-13,08:15,Returning Customer,Phone,Billing Issue,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),12.36,24,Yes,5.0,2025-04-13
+QRY-1307,2025-05-04,13:31,Returning Customer,Phone,General Inquiry,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),38.16,48,Yes,4.0,2025-05-06
+QRY-1308,2025-12-19,09:18,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,15.65,24,Yes,4.0,2025-12-20
+QRY-1309,2025-01-11,20:49,New Customer,Chatbot,Billing Issue,Medium,Yes,Yes,A001,Riya Sharma,Escalated,Pending Customer Response,,24,No,,
+QRY-1310,2025-12-31,19:41,Returning Customer,Chatbot,Refund Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),12.44,24,Yes,4.0,2026-01-01
+QRY-1311,2025-11-16,14:37,Premium/VIP,Social Media,Login/Account Access,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),29.38,48,Yes,4.0,2025-11-17
+QRY-1312,2025-06-22,12:40,Returning Customer,Chatbot,Technical Bug,High,Yes,Yes,A006,Arjun Mehta,In Progress,Pending Customer Response,,8,No,,
+QRY-1313,2025-11-04,14:42,Returning Customer,Live Chat,Technical Bug,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),14.53,24,Yes,3.0,2025-11-05
+QRY-1314,2025-01-19,17:45,Returning Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,40.63,48,Yes,3.0,2025-01-21
+QRY-1315,2025-12-03,16:11,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,14.59,48,Yes,4.0,2025-12-04
+QRY-1316,2025-06-21,18:05,Returning Customer,Live Chat,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.54,24,Yes,4.0,2025-06-22
+QRY-1317,2025-11-21,17:37,New Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.37,24,Yes,4.0,2025-11-22
+QRY-1318,2025-03-19,10:12,Premium/VIP,Email,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.25,24,Yes,3.0,2025-03-19
+QRY-1319,2025-06-10,18:03,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1320,2025-03-08,17:27,Returning Customer,Social Media,Feature Request,Medium,No,No,A001,Riya Sharma,Reopened,Unresolved,,24,No,,
+QRY-1321,2025-09-29,11:01,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.85,24,Yes,5.0,2025-09-29
+QRY-1322,2025-06-06,10:04,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,23.61,48,Yes,5.0,2025-06-07
+QRY-1323,2025-09-08,13:48,Returning Customer,Phone,Order Status,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,12.72,48,Yes,5.0,2025-09-09
+QRY-1324,2025-10-29,16:10,New Customer,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.63,24,Yes,5.0,2025-10-30
+QRY-1325,2025-12-01,08:03,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,7.7,24,Yes,4.0,2025-12-01
+QRY-1326,2025-01-05,12:26,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,20.18,24,Yes,4.0,2025-01-06
+QRY-1327,2025-02-24,15:12,Premium/VIP,Live Chat,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,3.73,8,Yes,4.0,2025-02-24
+QRY-1328,2025-09-12,11:44,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,32.08,48,Yes,5.0,2025-09-13
+QRY-1329,2025-02-21,12:41,New Customer,Social Media,Order Status,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),7.71,24,Yes,4.0,2025-02-21
+QRY-1330,2025-12-13,13:27,New Customer,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.14,48,Yes,3.0,2025-12-14
+QRY-1331,2025-02-17,13:52,Premium/VIP,Chatbot,Technical Bug,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,32.84,48,Yes,5.0,2025-02-18
+QRY-1332,2025-08-04,18:56,New Customer,Live Chat,Bot Misunderstanding,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),43.8,48,Yes,3.0,2025-08-06
+QRY-1333,2025-11-09,14:49,Premium/VIP,Phone,Technical Bug,Medium,No,No,A006,Arjun Mehta,Escalated,Pending Customer Response,,24,No,,
+QRY-1334,2025-02-27,14:28,New Customer,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,34.77,48,Yes,4.0,2025-03-01
+QRY-1335,2025-04-25,18:55,Returning Customer,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.47,24,Yes,4.0,2025-04-26
+QRY-1336,2025-10-13,17:03,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.35,24,Yes,4.0,2025-10-13
+QRY-1337,2025-05-04,13:17,Returning Customer,Email,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.31,24,Yes,4.0,2025-05-05
+QRY-1338,2025-09-12,19:41,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Reopened,Unresolved,,48,No,,
+QRY-1339,2025-09-18,16:13,New Customer,Chatbot,General Inquiry,Critical,Yes,No,N/A,N/A,In Progress,Unresolved,,4,No,,
+QRY-1340,2025-12-03,13:45,New Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1341,2025-12-26,09:02,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),18.0,24,Yes,4.0,2025-12-27
+QRY-1342,2025-07-21,11:29,Returning Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1343,2025-08-23,18:37,Returning Customer,Email,Escalation - Unresolved by Bot,Low,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),23.58,48,Yes,5.0,2025-08-24
+QRY-1344,2025-04-01,19:37,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1345,2025-08-03,17:58,Premium/VIP,Social Media,Order Status,Low,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),12.97,48,Yes,4.0,2025-08-04
+QRY-1346,2025-09-20,12:53,Premium/VIP,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),6.11,8,Yes,3.0,2025-09-20
+QRY-1347,2025-03-09,19:41,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,14.12,24,Yes,3.0,2025-03-10
+QRY-1348,2025-12-08,19:26,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),24.71,48,Yes,4.0,2025-12-09
+QRY-1349,2025-03-24,12:43,Returning Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1350,2025-11-12,18:47,Returning Customer,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),10.34,8,No,3.0,2025-11-13
+QRY-1351,2025-12-21,18:03,Premium/VIP,Social Media,Feature Request,Medium,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),4.97,24,Yes,5.0,2025-12-21
+QRY-1352,2025-08-15,11:58,Returning Customer,Email,Technical Bug,High,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),3.72,8,Yes,5.0,2025-08-15
+QRY-1353,2025-12-16,09:11,New Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.34,24,Yes,4.0,2025-12-16
+QRY-1354,2025-12-30,10:02,Returning Customer,Email,Bot Misunderstanding,High,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),6.37,8,Yes,5.0,2025-12-30
+QRY-1355,2025-10-21,16:22,New Customer,Chatbot,Login/Account Access,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),10.26,8,No,2.0,2025-10-22
+QRY-1356,2025-06-28,11:56,New Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1357,2025-02-28,18:22,Premium/VIP,Email,General Inquiry,Low,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),32.57,48,Yes,4.0,2025-03-02
+QRY-1358,2025-02-28,14:16,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.16,24,Yes,4.0,2025-03-01
+QRY-1359,2025-06-14,16:05,Returning Customer,Social Media,Login/Account Access,Low,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),15.59,48,Yes,5.0,2025-06-15
+QRY-1360,2025-04-20,18:27,Premium/VIP,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1361,2025-12-18,10:01,New Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,14.05,24,Yes,4.0,2025-12-19
+QRY-1362,2025-07-18,15:40,Returning Customer,Chatbot,Feature Request,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),19.97,24,Yes,4.0,2025-07-19
+QRY-1363,2025-10-27,08:44,New Customer,Email,Login/Account Access,Medium,No,No,A006,Arjun Mehta,In Progress,Unresolved,,24,No,,
+QRY-1364,2025-07-15,14:52,New Customer,Email,Billing Issue,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),19.29,24,Yes,4.0,2025-07-16
+QRY-1365,2025-11-28,13:00,New Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,8,No,,
+QRY-1366,2025-06-06,11:47,Premium/VIP,Phone,Technical Bug,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),41.05,48,Yes,3.0,2025-06-08
+QRY-1367,2025-04-03,18:51,Premium/VIP,Phone,Billing Issue,High,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),2.13,8,Yes,4.0,2025-04-03
+QRY-1368,2025-10-25,15:21,New Customer,Live Chat,Technical Bug,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),17.97,48,Yes,4.0,2025-10-26
+QRY-1369,2025-06-18,17:42,Returning Customer,Chatbot,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.04,24,Yes,4.0,2025-06-19
+QRY-1370,2025-11-25,14:17,Premium/VIP,Live Chat,Technical Bug,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),38.89,48,Yes,3.0,2025-11-27
+QRY-1371,2025-02-25,10:41,New Customer,Phone,Login/Account Access,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.11,8,Yes,5.0,2025-02-25
+QRY-1372,2025-11-20,08:52,New Customer,Chatbot,Feature Request,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),11.79,8,No,2.0,2025-11-20
+QRY-1373,2025-03-18,13:25,Premium/VIP,Email,Order Status,High,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),5.27,8,Yes,3.0,2025-03-18
+QRY-1374,2025-11-11,18:10,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,42.84,48,Yes,4.0,2025-11-13
+QRY-1375,2025-09-05,13:02,New Customer,Chatbot,Order Status,High,Yes,Yes,A002,Karthik Rao,Escalated,Pending Customer Response,,8,No,,
+QRY-1376,2025-07-04,14:30,Returning Customer,Chatbot,General Inquiry,High,Yes,No,N/A,N/A,In Progress,Unresolved,,8,No,,
+QRY-1377,2025-10-24,16:36,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1378,2025-09-22,14:22,Returning Customer,Email,Technical Bug,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),11.92,24,Yes,4.0,2025-09-23
+QRY-1379,2025-03-18,10:10,Returning Customer,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.96,24,Yes,4.0,2025-03-19
+QRY-1380,2025-09-03,15:13,New Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.9,24,Yes,5.0,2025-09-03
+QRY-1381,2025-01-29,10:16,Premium/VIP,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),19.95,24,Yes,4.0,2025-01-30
+QRY-1382,2025-05-26,09:13,Returning Customer,Email,General Inquiry,Medium,No,No,A002,Karthik Rao,In Progress,Pending Customer Response,,24,No,,
+QRY-1383,2025-11-16,18:32,Premium/VIP,Live Chat,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.27,48,Yes,5.0,2025-11-17
+QRY-1384,2025-09-16,18:26,Premium/VIP,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),21.11,24,Yes,4.0,2025-09-17
+QRY-1385,2025-03-02,09:30,New Customer,Email,Bot Misunderstanding,High,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),5.36,8,Yes,5.0,2025-03-02
+QRY-1386,2025-04-28,20:30,Premium/VIP,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.66,24,Yes,4.0,2025-04-29
+QRY-1387,2025-04-30,09:18,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.12,24,Yes,4.0,2025-04-30
+QRY-1388,2025-06-11,14:23,New Customer,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.16,48,Yes,3.0,2025-06-12
+QRY-1389,2025-12-15,14:48,Returning Customer,Live Chat,Order Status,Medium,Yes,No,N/A,N/A,Reopened,Unresolved,,24,No,,
+QRY-1390,2025-12-28,14:47,Returning Customer,Live Chat,Bot Misunderstanding,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.43,8,No,2.0,2025-12-28
+QRY-1391,2025-10-09,17:44,New Customer,Social Media,Billing Issue,Low,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),24.98,48,Yes,4.0,2025-10-10
+QRY-1392,2025-02-15,09:16,Returning Customer,Email,Order Status,Medium,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),13.38,24,Yes,3.0,2025-02-15
+QRY-1393,2025-03-31,18:31,Premium/VIP,Phone,General Inquiry,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),32.58,48,Yes,3.0,2025-04-02
+QRY-1394,2025-04-29,17:10,Premium/VIP,Live Chat,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.03,24,Yes,3.0,2025-04-30
+QRY-1395,2025-09-23,08:47,Returning Customer,Email,Login/Account Access,High,No,No,A005,Divya Nair,Reopened,Unresolved,,8,No,,
+QRY-1396,2025-04-26,17:12,New Customer,Email,General Inquiry,High,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),5.62,8,Yes,5.0,2025-04-26
+QRY-1397,2025-06-24,09:51,Returning Customer,Phone,Escalation - Unresolved by Bot,Critical,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),4.62,4,No,3.0,2025-06-24
+QRY-1398,2025-08-23,18:29,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.14,24,Yes,5.0,2025-08-24
+QRY-1399,2025-06-30,16:34,New Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.78,24,Yes,5.0,2025-07-01
+QRY-1400,2025-07-01,11:57,Premium/VIP,Live Chat,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,15.19,48,Yes,4.0,2025-07-02
+QRY-1401,2025-05-16,11:14,Returning Customer,Live Chat,Order Status,High,Yes,Yes,A001,Riya Sharma,Reopened,Unresolved,,8,No,,
+QRY-1402,2025-11-11,08:48,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Critical,Yes,Yes,A003,Megha Iyer,Escalated,Pending Customer Response,,4,No,,
+QRY-1403,2025-05-21,15:11,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1404,2025-01-17,16:22,Returning Customer,Live Chat,Feature Request,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,4.91,8,Yes,5.0,2025-01-17
+QRY-1405,2025-10-25,09:20,Returning Customer,Chatbot,Technical Bug,Medium,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),24.25,24,No,3.0,2025-10-26
+QRY-1406,2025-04-05,15:27,Returning Customer,Live Chat,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.24,24,Yes,4.0,2025-04-05
+QRY-1407,2025-02-21,19:17,New Customer,Phone,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.18,24,Yes,4.0,2025-02-22
+QRY-1408,2025-11-19,16:34,Returning Customer,Chatbot,Technical Bug,High,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),5.31,8,Yes,4.0,2025-11-19
+QRY-1409,2025-11-19,09:28,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),25.82,48,Yes,4.0,2025-11-20
+QRY-1410,2025-12-14,17:12,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,35.89,48,Yes,5.0,2025-12-16
+QRY-1411,2025-08-26,18:09,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),19.28,24,Yes,5.0,2025-08-27
+QRY-1412,2025-03-24,13:14,New Customer,Chatbot,Technical Bug,Low,Yes,Yes,A006,Arjun Mehta,In Progress,Unresolved,,48,No,,
+QRY-1413,2025-10-28,16:28,New Customer,Phone,Feature Request,Low,No,No,A002,Karthik Rao,Closed,Resolved by Agent (Direct),41.86,48,Yes,5.0,2025-10-30
+QRY-1414,2025-02-22,09:04,Returning Customer,Chatbot,General Inquiry,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),18.13,24,Yes,4.0,2025-02-23
+QRY-1415,2025-07-19,12:14,New Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,4.51,24,Yes,5.0,2025-07-19
+QRY-1416,2025-09-01,15:55,New Customer,Email,Escalation - Unresolved by Bot,High,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),5.85,8,Yes,4.0,2025-09-01
+QRY-1417,2025-11-22,17:27,Premium/VIP,Email,Escalation - Unresolved by Bot,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),18.48,24,Yes,4.0,2025-11-23
+QRY-1418,2025-06-05,08:00,Returning Customer,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),9.55,8,No,3.0,2025-06-05
+QRY-1419,2025-09-02,12:00,Returning Customer,Email,Feature Request,High,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),4.56,8,Yes,4.0,2025-09-02
+QRY-1420,2025-11-27,14:53,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1421,2025-05-26,18:47,Premium/VIP,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),5.39,8,Yes,4.0,2025-05-27
+QRY-1422,2025-08-20,12:44,New Customer,Chatbot,General Inquiry,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),46.0,48,Yes,4.0,2025-08-22
+QRY-1423,2025-01-05,11:05,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1424,2025-02-11,20:09,Returning Customer,Chatbot,Billing Issue,Low,Yes,Yes,A002,Karthik Rao,In Progress,Pending Customer Response,,48,No,,
+QRY-1425,2025-03-04,20:45,New Customer,Social Media,Order Status,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,5.69,24,Yes,5.0,2025-03-05
+QRY-1426,2025-04-17,15:24,Returning Customer,Chatbot,Refund Request,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,5.35,8,Yes,4.0,2025-04-17
+QRY-1427,2025-01-27,18:13,New Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,22.25,48,Yes,4.0,2025-01-28
+QRY-1428,2025-01-22,17:50,Returning Customer,Chatbot,General Inquiry,Medium,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),8.65,24,Yes,5.0,2025-01-23
+QRY-1429,2025-11-17,08:03,Returning Customer,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,9.7,24,Yes,3.0,2025-11-17
+QRY-1430,2025-11-27,20:22,Returning Customer,Chatbot,General Inquiry,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),23.18,24,Yes,3.0,2025-11-28
+QRY-1431,2025-12-23,15:12,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.98,24,Yes,4.0,2025-12-24
+QRY-1432,2025-03-21,15:18,Returning Customer,Email,Refund Request,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),7.34,24,Yes,5.0,2025-03-21
+QRY-1433,2025-05-03,13:46,Returning Customer,Email,Login/Account Access,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),17.78,24,Yes,3.0,2025-05-04
+QRY-1434,2025-05-25,13:26,New Customer,Email,Technical Bug,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),14.85,48,Yes,5.0,2025-05-26
+QRY-1435,2025-07-18,18:31,New Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,24,No,,
+QRY-1436,2025-04-17,18:31,Returning Customer,Email,Login/Account Access,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),11.49,24,Yes,4.0,2025-04-18
+QRY-1437,2025-12-29,08:52,Returning Customer,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.29,24,Yes,4.0,2025-12-30
+QRY-1438,2025-04-08,11:33,Returning Customer,Phone,Order Status,Medium,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),5.9,24,Yes,3.0,2025-04-08
+QRY-1439,2025-07-03,18:29,New Customer,Chatbot,Feature Request,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),9.33,8,No,2.0,2025-07-04
+QRY-1440,2025-06-11,16:20,Returning Customer,Email,Technical Bug,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),14.14,24,Yes,3.0,2025-06-12
+QRY-1441,2025-10-09,19:16,Returning Customer,Chatbot,Technical Bug,Critical,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),4.37,4,No,4.0,2025-10-09
+QRY-1442,2025-01-04,12:14,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.22,8,No,5.0,2025-01-04
+QRY-1443,2025-10-20,17:09,New Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.99,48,Yes,4.0,2025-10-21
+QRY-1444,2025-10-19,11:46,New Customer,Live Chat,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.75,24,Yes,5.0,2025-10-20
+QRY-1445,2025-11-25,12:02,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1446,2025-03-03,20:14,New Customer,Email,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.69,24,Yes,4.0,2025-03-04
+QRY-1447,2025-07-21,15:48,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),13.97,48,Yes,4.0,2025-07-22
+QRY-1448,2025-01-26,16:25,Returning Customer,Email,Refund Request,Low,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),25.31,48,Yes,3.0,2025-01-27
+QRY-1449,2025-10-15,17:47,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,28.74,48,Yes,5.0,2025-10-16
+QRY-1450,2025-07-31,14:23,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A003,Megha Iyer,In Progress,Unresolved,,48,No,,
+QRY-1451,2025-11-16,10:28,Returning Customer,Chatbot,Billing Issue,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.74,8,Yes,5.0,2025-11-16
+QRY-1452,2025-03-17,12:00,Returning Customer,Chatbot,Technical Bug,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),20.32,24,Yes,4.0,2025-03-18
+QRY-1453,2025-10-07,16:48,Premium/VIP,Email,Refund Request,Medium,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),4.33,24,Yes,4.0,2025-10-07
+QRY-1454,2025-03-29,08:18,New Customer,Email,Order Status,High,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),2.08,8,Yes,4.0,2025-03-29
+QRY-1455,2025-12-06,18:23,Returning Customer,Phone,Login/Account Access,Low,No,No,A002,Karthik Rao,Closed,Resolved by Agent (Direct),26.31,48,Yes,5.0,2025-12-07
+QRY-1456,2025-11-02,16:05,Returning Customer,Social Media,Bot Misunderstanding,Low,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),30.06,48,Yes,3.0,2025-11-03
+QRY-1457,2025-07-21,19:10,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,43.23,48,Yes,5.0,2025-07-23
+QRY-1458,2025-07-18,08:35,Returning Customer,Chatbot,Refund Request,Low,Yes,Yes,A002,Karthik Rao,Reopened,Pending Customer Response,,48,No,,
+QRY-1459,2025-08-02,11:36,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.72,24,Yes,4.0,2025-08-02
+QRY-1460,2025-10-05,18:51,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,8,No,,
+QRY-1461,2025-03-16,18:59,Premium/VIP,Email,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.24,48,Yes,3.0,2025-03-17
+QRY-1462,2025-07-30,12:28,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,30.03,48,Yes,5.0,2025-07-31
+QRY-1463,2025-10-18,17:14,New Customer,Chatbot,Order Status,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),41.46,48,Yes,3.0,2025-10-20
+QRY-1464,2025-07-18,15:30,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,42.21,48,Yes,4.0,2025-07-20
+QRY-1465,2025-12-10,11:48,Premium/VIP,Phone,Order Status,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),19.7,48,Yes,4.0,2025-12-11
+QRY-1466,2025-01-22,17:47,Premium/VIP,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1467,2025-01-20,16:06,Premium/VIP,Phone,General Inquiry,Medium,No,No,A002,Karthik Rao,Closed,Resolved by Agent (Direct),11.12,24,Yes,5.0,2025-01-21
+QRY-1468,2025-10-13,14:33,Premium/VIP,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,23.21,48,Yes,5.0,2025-10-14
+QRY-1469,2025-03-14,15:53,New Customer,Email,General Inquiry,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),33.06,48,Yes,4.0,2025-03-16
+QRY-1470,2025-07-31,13:28,Returning Customer,Email,Billing Issue,Low,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),11.25,48,Yes,4.0,2025-08-01
+QRY-1471,2025-03-25,19:46,Returning Customer,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,48,No,,
+QRY-1472,2025-07-13,16:24,Returning Customer,Phone,Billing Issue,High,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),2.77,8,Yes,3.0,2025-07-13
+QRY-1473,2025-12-31,08:26,Returning Customer,Live Chat,Refund Request,Low,Yes,Yes,A006,Arjun Mehta,Reopened,Pending Customer Response,,48,No,,
+QRY-1474,2025-11-15,20:16,Returning Customer,Phone,Billing Issue,Medium,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),12.88,24,Yes,4.0,2025-11-16
+QRY-1475,2025-08-15,09:38,Returning Customer,Email,Billing Issue,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),15.47,48,Yes,4.0,2025-08-16
+QRY-1476,2025-01-29,18:22,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,41.13,48,Yes,4.0,2025-01-31
+QRY-1477,2025-12-11,12:39,Returning Customer,Email,Escalation - Unresolved by Bot,Low,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),24.27,48,Yes,4.0,2025-12-12
+QRY-1478,2025-02-04,20:27,New Customer,Email,Escalation - Unresolved by Bot,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),22.9,48,Yes,4.0,2025-02-05
+QRY-1479,2025-10-20,19:40,Returning Customer,Email,Escalation - Unresolved by Bot,Critical,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),4.45,4,No,3.0,2025-10-21
+QRY-1480,2025-11-16,13:59,Returning Customer,Email,Bot Misunderstanding,Medium,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),7.24,24,Yes,4.0,2025-11-16
+QRY-1481,2025-01-01,09:01,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.45,24,Yes,2.0,2025-01-01
+QRY-1482,2025-10-14,20:40,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,26.24,48,Yes,5.0,2025-10-15
+QRY-1483,2025-06-24,14:46,Returning Customer,Chatbot,Billing Issue,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),8.02,8,No,3.0,2025-06-24
+QRY-1484,2025-03-11,15:09,Returning Customer,Email,General Inquiry,High,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),2.0,8,Yes,3.0,2025-03-11
+QRY-1485,2025-10-12,16:01,Premium/VIP,Chatbot,Order Status,Medium,Yes,Yes,A003,Megha Iyer,In Progress,Unresolved,,24,No,,
+QRY-1486,2025-07-12,18:34,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.66,24,Yes,4.0,2025-07-13
+QRY-1487,2025-07-31,09:31,Returning Customer,Live Chat,Order Status,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1488,2025-02-17,15:32,New Customer,Phone,Billing Issue,High,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),6.87,8,Yes,4.0,2025-02-17
+QRY-1489,2025-02-20,16:43,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),22.2,48,Yes,3.0,2025-02-21
+QRY-1490,2025-11-01,09:21,Returning Customer,Chatbot,General Inquiry,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),8.76,8,No,3.0,2025-11-01
+QRY-1491,2025-04-09,12:17,New Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A002,Karthik Rao,Reopened,Pending Customer Response,,48,No,,
+QRY-1492,2025-04-16,16:22,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.17,48,Yes,4.0,2025-04-17
+QRY-1493,2025-06-23,16:28,Returning Customer,Email,Billing Issue,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),11.1,48,Yes,4.0,2025-06-24
+QRY-1494,2025-11-19,19:44,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.57,24,Yes,3.0,2025-11-20
+QRY-1495,2025-08-27,17:08,Returning Customer,Phone,Login/Account Access,High,No,No,A004,Sanjay Verma,In Progress,Unresolved,,8,No,,
+QRY-1496,2025-04-29,11:09,Returning Customer,Chatbot,Refund Request,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),10.8,8,No,3.0,2025-04-29
+QRY-1497,2025-02-27,13:30,Returning Customer,Chatbot,General Inquiry,High,Yes,Yes,A005,Divya Nair,In Progress,Pending Customer Response,,8,No,,
+QRY-1498,2025-06-16,16:41,Returning Customer,Email,Login/Account Access,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),5.74,8,Yes,4.0,2025-06-16
+QRY-1499,2025-02-03,13:13,Returning Customer,Chatbot,Feature Request,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,2.85,8,Yes,4.0,2025-02-03
+QRY-1500,2025-09-07,09:37,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,10.51,48,Yes,3.0,2025-09-07
+QRY-1501,2025-11-02,20:52,New Customer,Email,Feature Request,Low,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,48,No,,
+QRY-1502,2025-11-22,20:00,New Customer,Email,Bot Misunderstanding,Medium,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),7.52,24,Yes,4.0,2025-11-23
+QRY-1503,2025-12-14,12:58,Premium/VIP,Phone,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.28,24,Yes,5.0,2025-12-15
+QRY-1504,2025-05-31,08:23,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Critical,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),4.36,4,No,2.0,2025-05-31
+QRY-1505,2025-11-17,13:45,New Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.39,24,Yes,5.0,2025-11-17
+QRY-1506,2025-07-04,14:09,New Customer,Live Chat,Refund Request,Critical,Yes,Yes,A001,Riya Sharma,Escalated,Pending Customer Response,,4,No,,
+QRY-1507,2025-12-03,14:08,Premium/VIP,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,23.33,48,Yes,3.0,2025-12-04
+QRY-1508,2025-08-19,14:22,Returning Customer,Email,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,22.79,48,Yes,4.0,2025-08-20
+QRY-1509,2025-07-07,08:02,Returning Customer,Chatbot,General Inquiry,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),20.14,24,Yes,4.0,2025-07-08
+QRY-1510,2025-05-24,15:33,New Customer,Email,Login/Account Access,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),21.29,24,Yes,3.0,2025-05-25
+QRY-1511,2025-11-21,16:51,Returning Customer,Phone,Refund Request,Medium,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),13.23,24,Yes,4.0,2025-11-22
+QRY-1512,2025-05-31,12:10,Returning Customer,Email,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,14.41,24,Yes,3.0,2025-06-01
+QRY-1513,2025-12-03,12:51,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,30.17,48,Yes,4.0,2025-12-04
+QRY-1514,2025-11-06,10:58,New Customer,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),10.25,24,Yes,5.0,2025-11-06
+QRY-1515,2025-01-17,13:05,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.28,24,Yes,4.0,2025-01-17
+QRY-1516,2025-06-26,08:41,New Customer,Chatbot,Refund Request,High,Yes,Yes,A004,Sanjay Verma,Escalated,Pending Customer Response,,8,No,,
+QRY-1517,2025-09-30,11:24,Premium/VIP,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,18.35,24,Yes,4.0,2025-10-01
+QRY-1518,2025-06-11,16:43,Returning Customer,Email,Billing Issue,Low,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),31.47,48,Yes,4.0,2025-06-13
+QRY-1519,2025-05-11,18:37,New Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.51,24,Yes,5.0,2025-05-12
+QRY-1520,2025-12-20,10:20,New Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),14.74,48,Yes,4.0,2025-12-21
+QRY-1521,2025-04-09,08:01,Premium/VIP,Email,Login/Account Access,Low,No,No,A002,Karthik Rao,Closed,Resolved by Agent (Direct),30.97,48,Yes,5.0,2025-04-10
+QRY-1522,2025-03-03,09:54,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.52,24,Yes,3.0,2025-03-04
+QRY-1523,2025-11-24,15:59,Returning Customer,Live Chat,Refund Request,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),10.22,8,No,3.0,2025-11-25
+QRY-1524,2025-02-01,14:24,Returning Customer,Chatbot,Technical Bug,Critical,Yes,Yes,A002,Karthik Rao,Escalated,Pending Customer Response,,4,No,,
+QRY-1525,2025-11-09,14:11,Returning Customer,Email,General Inquiry,Low,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),40.85,48,Yes,4.0,2025-11-11
+QRY-1526,2025-10-20,19:16,Returning Customer,Email,General Inquiry,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),31.93,48,Yes,4.0,2025-10-22
+QRY-1527,2025-12-25,13:57,Premium/VIP,Email,Feature Request,Medium,No,No,A004,Sanjay Verma,Closed,Resolved by Agent (Direct),11.27,24,Yes,4.0,2025-12-26
+QRY-1528,2025-04-26,08:24,Premium/VIP,Email,General Inquiry,Low,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),22.42,48,Yes,4.0,2025-04-27
+QRY-1529,2025-11-28,09:23,Returning Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),5.87,8,Yes,3.0,2025-11-28
+QRY-1530,2025-12-23,14:57,New Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.41,24,Yes,5.0,2025-12-23
+QRY-1531,2025-01-13,19:37,Returning Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1532,2025-01-19,13:03,New Customer,Chatbot,Technical Bug,High,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),7.9,8,Yes,4.0,2025-01-19
+QRY-1533,2025-10-24,11:59,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,30.26,48,Yes,4.0,2025-10-25
+QRY-1534,2025-11-29,10:00,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),7.07,24,Yes,4.0,2025-11-29
+QRY-1535,2025-09-12,17:51,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,48,No,,
+QRY-1536,2025-06-14,20:13,New Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.02,24,Yes,4.0,2025-06-15
+QRY-1537,2025-03-26,15:15,Returning Customer,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.56,48,Yes,5.0,2025-03-26
+QRY-1538,2025-02-15,19:41,Returning Customer,Live Chat,Refund Request,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),9.58,24,Yes,4.0,2025-02-16
+QRY-1539,2025-08-19,14:15,New Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1540,2025-06-28,14:00,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,48,No,,
+QRY-1541,2025-08-26,20:40,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,40.81,48,Yes,5.0,2025-08-28
+QRY-1542,2025-01-28,18:23,Returning Customer,Chatbot,Refund Request,Low,Yes,Yes,A004,Sanjay Verma,Escalated,Pending Customer Response,,48,No,,
+QRY-1543,2025-04-01,10:50,Premium/VIP,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.44,24,Yes,5.0,2025-04-02
+QRY-1544,2025-12-13,13:14,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,15.94,48,Yes,3.0,2025-12-14
+QRY-1545,2025-03-16,11:59,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,43.12,48,Yes,4.0,2025-03-18
+QRY-1546,2025-03-07,08:44,Returning Customer,Chatbot,Billing Issue,Low,Yes,Yes,A004,Sanjay Verma,Escalated,Pending Customer Response,,48,No,,
+QRY-1547,2025-11-06,10:50,New Customer,Email,Bot Misunderstanding,Medium,No,No,A004,Sanjay Verma,Reopened,Unresolved,,24,No,,
+QRY-1548,2025-08-25,12:00,Returning Customer,Chatbot,Feature Request,Medium,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,24,No,,
+QRY-1549,2025-10-21,08:26,Returning Customer,Email,Billing Issue,Low,No,No,A001,Riya Sharma,In Progress,Pending Customer Response,,48,No,,
+QRY-1550,2025-08-20,15:15,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),12.32,24,Yes,4.0,2025-08-21
+QRY-1551,2025-06-06,10:45,New Customer,Live Chat,General Inquiry,High,Yes,Yes,A004,Sanjay Verma,Closed,Resolved by Agent (After Bot Handoff),5.6,8,Yes,4.0,2025-06-06
+QRY-1552,2025-04-05,20:55,New Customer,Live Chat,Technical Bug,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),23.08,24,Yes,4.0,2025-04-06
+QRY-1553,2025-05-19,19:39,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,17.24,24,Yes,4.0,2025-05-20
+QRY-1554,2025-12-12,13:56,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,31.33,48,Yes,3.0,2025-12-13
+QRY-1555,2025-03-12,13:15,Premium/VIP,Email,Escalation - Unresolved by Bot,Low,No,No,A005,Divya Nair,In Progress,Pending Customer Response,,48,No,,
+QRY-1556,2025-06-14,13:57,New Customer,Chatbot,Refund Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),15.75,24,Yes,3.0,2025-06-15
+QRY-1557,2025-03-04,15:45,New Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),16.12,24,Yes,5.0,2025-03-05
+QRY-1558,2025-04-07,15:05,Premium/VIP,Chatbot,Login/Account Access,Medium,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),11.97,24,Yes,3.0,2025-04-08
+QRY-1559,2025-09-12,10:55,New Customer,Email,Order Status,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),6.38,24,Yes,3.0,2025-09-12
+QRY-1560,2025-05-30,11:04,Premium/VIP,Chatbot,Billing Issue,High,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),8.77,8,No,3.0,2025-05-30
+QRY-1561,2025-06-17,15:37,Returning Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,8,No,,
+QRY-1562,2025-09-05,13:18,Premium/VIP,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,33.63,48,Yes,5.0,2025-09-06
+QRY-1563,2025-12-21,18:50,Premium/VIP,Chatbot,Bot Misunderstanding,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),20.37,48,Yes,3.0,2025-12-22
+QRY-1564,2025-10-15,19:02,Returning Customer,Chatbot,Technical Bug,Critical,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),3.93,4,Yes,5.0,2025-10-15
+QRY-1565,2025-08-23,13:09,Returning Customer,Email,Billing Issue,Critical,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),1.88,4,Yes,4.0,2025-08-23
+QRY-1566,2025-10-21,18:09,Returning Customer,Chatbot,General Inquiry,Low,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),30.83,48,Yes,3.0,2025-10-23
+QRY-1567,2025-08-17,13:05,Returning Customer,Email,Technical Bug,Low,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),35.62,48,Yes,5.0,2025-08-19
+QRY-1568,2025-02-12,16:54,Premium/VIP,Social Media,General Inquiry,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1569,2025-12-08,13:25,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,24,No,,
+QRY-1570,2025-04-21,19:56,Returning Customer,Chatbot,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.47,24,Yes,5.0,2025-04-22
+QRY-1571,2025-10-28,17:05,Premium/VIP,Email,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,35.22,48,Yes,4.0,2025-10-30
+QRY-1572,2025-07-29,18:58,Returning Customer,Email,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.21,24,Yes,4.0,2025-07-30
+QRY-1573,2025-10-27,12:31,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,Yes,A002,Karthik Rao,In Progress,Unresolved,,24,No,,
+QRY-1574,2025-03-05,18:42,Returning Customer,Email,Refund Request,Medium,Yes,No,N/A,N/A,Reopened,Unresolved,,24,No,,
+QRY-1575,2025-10-25,15:36,Returning Customer,Email,Feature Request,High,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),4.29,8,Yes,4.0,2025-10-25
+QRY-1576,2025-01-09,12:10,Returning Customer,Email,Billing Issue,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1577,2025-07-02,08:18,Returning Customer,Phone,Refund Request,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),20.55,24,Yes,5.0,2025-07-03
+QRY-1578,2025-12-17,20:19,New Customer,Live Chat,Refund Request,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),9.59,24,Yes,3.0,2025-12-18
+QRY-1579,2025-05-25,13:49,New Customer,Phone,General Inquiry,Medium,Yes,Yes,A002,Karthik Rao,Escalated,Pending Customer Response,,24,No,,
+QRY-1580,2025-11-11,19:53,Returning Customer,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),11.2,8,No,3.0,2025-11-12
+QRY-1581,2025-06-28,12:44,Premium/VIP,Chatbot,Technical Bug,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,20.31,48,Yes,4.0,2025-06-29
+QRY-1582,2025-01-15,19:52,New Customer,Phone,Login/Account Access,Low,No,No,A002,Karthik Rao,Reopened,Unresolved,,48,No,,
+QRY-1583,2025-12-20,20:50,Returning Customer,Live Chat,Login/Account Access,Low,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),12.18,48,Yes,3.0,2025-12-21
+QRY-1584,2025-05-10,08:04,Returning Customer,Live Chat,Refund Request,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),23.22,24,Yes,3.0,2025-05-11
+QRY-1585,2025-06-29,08:05,Premium/VIP,Phone,Bot Misunderstanding,High,No,No,A003,Megha Iyer,In Progress,Pending Customer Response,,8,No,,
+QRY-1586,2025-09-16,17:04,Returning Customer,Live Chat,Login/Account Access,High,Yes,Yes,A006,Arjun Mehta,Escalated,Pending Customer Response,,8,No,,
+QRY-1587,2025-10-03,08:46,Premium/VIP,Phone,Login/Account Access,High,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),5.84,8,Yes,5.0,2025-10-03
+QRY-1588,2025-07-01,14:27,Returning Customer,Chatbot,Order Status,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),8.99,24,Yes,3.0,2025-07-01
+QRY-1589,2025-07-04,19:18,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),17.81,24,Yes,4.0,2025-07-05
+QRY-1590,2025-10-11,14:18,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,21.23,48,Yes,4.0,2025-10-12
+QRY-1591,2025-12-12,15:43,Returning Customer,Email,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.63,24,Yes,5.0,2025-12-13
+QRY-1592,2025-02-03,13:12,Returning Customer,Live Chat,Technical Bug,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,34.11,48,Yes,3.0,2025-02-04
+QRY-1593,2025-10-25,17:17,Premium/VIP,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.65,24,Yes,5.0,2025-10-25
+QRY-1594,2025-04-29,18:08,New Customer,Chatbot,Billing Issue,Low,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),17.45,48,Yes,4.0,2025-04-30
+QRY-1595,2025-06-17,10:19,Returning Customer,Live Chat,Login/Account Access,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,3.05,8,Yes,4.0,2025-06-17
+QRY-1596,2025-06-25,20:55,New Customer,Social Media,Escalation - Unresolved by Bot,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),6.14,24,Yes,4.0,2025-06-26
+QRY-1597,2025-07-12,15:29,Premium/VIP,Email,Billing Issue,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),13.91,48,Yes,4.0,2025-07-13
+QRY-1598,2025-02-26,17:43,Returning Customer,Live Chat,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.81,24,Yes,5.0,2025-02-27
+QRY-1599,2025-05-15,15:37,Premium/VIP,Chatbot,Feature Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),17.63,24,Yes,3.0,2025-05-16
+QRY-1600,2025-10-26,08:48,Premium/VIP,Chatbot,Technical Bug,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),18.9,24,Yes,5.0,2025-10-27
+QRY-1601,2025-11-28,12:37,Returning Customer,Chatbot,Login/Account Access,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),8.48,8,No,3.0,2025-11-28
+QRY-1602,2025-09-21,14:17,Premium/VIP,Email,Billing Issue,Medium,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),9.8,24,Yes,4.0,2025-09-22
+QRY-1603,2025-09-08,09:44,Returning Customer,Email,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,42.9,48,Yes,3.0,2025-09-10
+QRY-1604,2025-02-08,16:13,Returning Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,42.49,48,Yes,3.0,2025-02-10
+QRY-1605,2025-10-24,09:37,Returning Customer,Email,Technical Bug,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,31.46,48,Yes,4.0,2025-10-25
+QRY-1606,2025-10-04,13:12,Returning Customer,Email,Feature Request,Medium,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,24,No,,
+QRY-1607,2025-10-23,15:13,Returning Customer,Email,General Inquiry,Low,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),34.16,48,Yes,3.0,2025-10-25
+QRY-1608,2025-04-13,13:29,Returning Customer,Live Chat,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1609,2025-11-21,11:54,New Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,22.61,48,Yes,4.0,2025-11-22
+QRY-1610,2025-06-08,15:31,Premium/VIP,Chatbot,Escalation - Unresolved by Bot,Critical,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),3.97,4,Yes,4.0,2025-06-08
+QRY-1611,2025-05-23,18:35,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),23.14,24,Yes,4.0,2025-05-24
+QRY-1612,2025-07-28,13:42,Returning Customer,Live Chat,Login/Account Access,Medium,Yes,Yes,A002,Karthik Rao,Escalated,Pending Customer Response,,24,No,,
+QRY-1613,2025-09-25,18:53,New Customer,Phone,Escalation - Unresolved by Bot,Low,No,No,A001,Riya Sharma,In Progress,Unresolved,,48,No,,
+QRY-1614,2025-05-01,14:13,New Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,29.22,48,Yes,4.0,2025-05-02
+QRY-1615,2025-07-11,19:07,New Customer,Email,Technical Bug,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),20.87,24,Yes,4.0,2025-07-12
+QRY-1616,2025-01-11,18:57,Premium/VIP,Live Chat,Billing Issue,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,6.44,8,Yes,3.0,2025-01-12
+QRY-1617,2025-07-16,12:40,Returning Customer,Live Chat,Technical Bug,High,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,8,No,,
+QRY-1618,2025-07-21,12:19,New Customer,Live Chat,Login/Account Access,High,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,8,No,,
+QRY-1619,2025-11-26,14:50,Returning Customer,Chatbot,Billing Issue,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1620,2025-02-21,10:44,Returning Customer,Chatbot,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.16,24,Yes,5.0,2025-02-21
+QRY-1621,2025-11-19,15:50,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),16.68,48,Yes,4.0,2025-11-20
+QRY-1622,2025-11-29,20:08,Returning Customer,Chatbot,Feature Request,High,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),5.85,8,Yes,3.0,2025-11-30
+QRY-1623,2025-02-13,14:23,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A005,Divya Nair,Escalated,Pending Customer Response,,24,No,,
+QRY-1624,2025-11-28,17:40,New Customer,Social Media,Order Status,High,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),1.96,8,Yes,5.0,2025-11-28
+QRY-1625,2025-11-04,12:09,Returning Customer,Chatbot,Login/Account Access,Critical,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,4,No,,
+QRY-1626,2025-08-21,18:31,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,25.79,48,Yes,5.0,2025-08-22
+QRY-1627,2025-05-25,19:43,New Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.24,24,Yes,3.0,2025-05-26
+QRY-1628,2025-05-08,13:37,Premium/VIP,Email,General Inquiry,Low,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),15.64,48,Yes,3.0,2025-05-09
+QRY-1629,2025-02-07,09:35,Returning Customer,Phone,Billing Issue,Low,No,No,A003,Megha Iyer,Reopened,Pending Customer Response,,48,No,,
+QRY-1630,2025-01-03,12:32,Returning Customer,Chatbot,Feature Request,Low,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),17.46,48,Yes,4.0,2025-01-04
+QRY-1631,2025-09-10,13:56,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Reopened,Unresolved,,48,No,,
+QRY-1632,2025-05-24,19:23,Returning Customer,Phone,Feature Request,Low,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),23.69,48,Yes,4.0,2025-05-25
+QRY-1633,2025-03-19,16:54,New Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.89,48,Yes,3.0,2025-03-20
+QRY-1634,2025-03-01,15:02,Returning Customer,Live Chat,General Inquiry,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),19.96,24,Yes,3.0,2025-03-02
+QRY-1635,2025-05-26,10:53,Returning Customer,Live Chat,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,24,No,,
+QRY-1636,2025-08-02,09:15,New Customer,Phone,General Inquiry,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),6.2,24,Yes,5.0,2025-08-02
+QRY-1637,2025-02-24,13:09,Returning Customer,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,17.7,48,Yes,4.0,2025-02-25
+QRY-1638,2025-11-15,15:20,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,34.78,48,Yes,4.0,2025-11-17
+QRY-1639,2025-11-05,14:05,Returning Customer,Chatbot,Feature Request,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),41.68,48,Yes,4.0,2025-11-07
+QRY-1640,2025-12-01,10:07,Returning Customer,Chatbot,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.86,24,Yes,4.0,2025-12-02
+QRY-1641,2025-02-19,13:32,Returning Customer,Phone,Order Status,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),5.62,24,Yes,4.0,2025-02-19
+QRY-1642,2025-11-19,14:05,Returning Customer,Social Media,Billing Issue,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),6.79,24,Yes,5.0,2025-11-19
+QRY-1643,2025-11-19,18:33,Premium/VIP,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,43.43,48,Yes,4.0,2025-11-21
+QRY-1644,2025-08-07,12:36,Returning Customer,Phone,Billing Issue,Medium,No,No,A005,Divya Nair,Closed,Resolved by Agent (Direct),5.7,24,Yes,5.0,2025-08-07
+QRY-1645,2025-10-19,12:22,New Customer,Live Chat,Refund Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.23,24,Yes,4.0,2025-10-19
+QRY-1646,2025-12-27,12:20,Returning Customer,Chatbot,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.87,8,Yes,4.0,2025-12-27
+QRY-1647,2025-04-05,09:47,Returning Customer,Chatbot,Refund Request,High,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),4.7,8,Yes,3.0,2025-04-05
+QRY-1648,2025-12-03,19:38,Returning Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,32.85,48,Yes,4.0,2025-12-05
+QRY-1649,2025-06-04,09:08,New Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,15.53,48,Yes,4.0,2025-06-05
+QRY-1650,2025-11-17,20:34,New Customer,Live Chat,Order Status,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),16.98,48,Yes,3.0,2025-11-18
+QRY-1651,2025-12-26,15:31,New Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,38.02,48,Yes,5.0,2025-12-28
+QRY-1652,2025-08-10,14:54,Returning Customer,Email,General Inquiry,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,13.24,24,Yes,4.0,2025-08-11
+QRY-1653,2025-12-14,15:14,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1654,2025-03-01,15:39,New Customer,Chatbot,Technical Bug,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),13.19,24,Yes,4.0,2025-03-02
+QRY-1655,2025-06-23,17:54,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,32.23,48,Yes,5.0,2025-06-25
+QRY-1656,2025-08-30,20:54,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.12,24,Yes,3.0,2025-08-31
+QRY-1657,2025-09-10,12:15,Returning Customer,Social Media,Order Status,Medium,No,No,A003,Megha Iyer,In Progress,Pending Customer Response,,24,No,,
+QRY-1658,2025-02-02,13:27,New Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1659,2025-03-19,19:55,New Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1660,2025-11-09,17:50,New Customer,Chatbot,Login/Account Access,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),6.08,8,Yes,4.0,2025-11-09
+QRY-1661,2025-05-30,19:28,New Customer,Phone,Escalation - Unresolved by Bot,Medium,No,No,A003,Megha Iyer,In Progress,Unresolved,,24,No,,
+QRY-1662,2025-08-01,20:49,Returning Customer,Live Chat,Billing Issue,Low,Yes,Yes,A005,Divya Nair,Closed,Resolved by Agent (After Bot Handoff),20.58,48,Yes,3.0,2025-08-02
+QRY-1663,2025-05-06,10:48,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Reopened,Unresolved,,24,No,,
+QRY-1664,2025-01-16,15:09,New Customer,Email,Billing Issue,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),21.68,24,Yes,5.0,2025-01-17
+QRY-1665,2025-02-01,14:48,Premium/VIP,Email,Billing Issue,Medium,No,No,A001,Riya Sharma,In Progress,Unresolved,,24,No,,
+QRY-1666,2025-08-03,14:56,Returning Customer,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),6.61,8,Yes,5.0,2025-08-03
+QRY-1667,2025-08-17,18:13,Returning Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),18.07,24,Yes,4.0,2025-08-18
+QRY-1668,2025-04-12,12:05,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,13.73,24,Yes,4.0,2025-04-13
+QRY-1669,2025-06-24,20:40,Returning Customer,Phone,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,48,No,,
+QRY-1670,2025-01-31,13:16,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),17.3,24,Yes,4.0,2025-02-01
+QRY-1671,2025-06-23,11:51,New Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.75,8,Yes,4.0,2025-06-23
+QRY-1672,2025-05-07,09:20,Returning Customer,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),14.66,24,Yes,3.0,2025-05-07
+QRY-1673,2025-02-17,08:27,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1674,2025-10-27,15:40,Premium/VIP,Live Chat,Feature Request,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.82,4,Yes,5.0,2025-10-27
+QRY-1675,2025-03-08,19:32,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A006,Arjun Mehta,Escalated,Pending Customer Response,,48,No,,
+QRY-1676,2025-03-02,17:54,New Customer,Chatbot,Feature Request,Low,Yes,Yes,A005,Divya Nair,Reopened,Unresolved,,48,No,,
+QRY-1677,2025-05-31,15:01,New Customer,Email,Bot Misunderstanding,Low,No,No,A003,Megha Iyer,In Progress,Unresolved,,48,No,,
+QRY-1678,2025-01-02,09:35,Returning Customer,Chatbot,Technical Bug,Low,Yes,No,N/A,N/A,In Progress,Unresolved,,48,No,,
+QRY-1679,2025-11-07,10:48,Returning Customer,Email,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,5.61,24,Yes,5.0,2025-11-07
+QRY-1680,2025-11-16,14:24,New Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,6.9,8,Yes,5.0,2025-11-16
+QRY-1681,2025-10-20,18:50,Returning Customer,Chatbot,Refund Request,Medium,Yes,No,N/A,N/A,In Progress,Pending Customer Response,,24,No,,
+QRY-1682,2025-09-01,16:57,New Customer,Phone,Billing Issue,Low,Yes,Yes,A001,Riya Sharma,In Progress,Unresolved,,48,No,,
+QRY-1683,2025-02-13,20:34,Premium/VIP,Chatbot,Technical Bug,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),10.25,24,Yes,3.0,2025-02-14
+QRY-1684,2025-09-28,13:24,Returning Customer,Social Media,Refund Request,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),14.23,48,Yes,3.0,2025-09-29
+QRY-1685,2025-11-11,13:11,New Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.84,24,Yes,4.0,2025-11-11
+QRY-1686,2025-03-03,08:12,Returning Customer,Email,Order Status,High,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),2.43,8,Yes,4.0,2025-03-03
+QRY-1687,2025-09-05,08:26,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,3.37,8,Yes,4.0,2025-09-05
+QRY-1688,2025-03-06,12:36,Returning Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,In Progress,Unresolved,,24,No,,
+QRY-1689,2025-10-12,15:02,Returning Customer,Social Media,Billing Issue,High,No,No,A006,Arjun Mehta,Escalated,Pending Customer Response,,8,No,,
+QRY-1690,2025-09-04,12:38,Returning Customer,Chatbot,Refund Request,High,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),10.65,8,No,3.0,2025-09-04
+QRY-1691,2025-02-05,12:05,Returning Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.8,24,Yes,5.0,2025-02-05
+QRY-1692,2025-06-12,18:21,New Customer,Live Chat,Refund Request,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.52,4,Yes,4.0,2025-06-12
+QRY-1693,2025-12-21,10:41,New Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,20.11,24,Yes,4.0,2025-12-22
+QRY-1694,2025-07-21,16:05,Returning Customer,Phone,Login/Account Access,Medium,No,No,A004,Sanjay Verma,In Progress,Unresolved,,24,No,,
+QRY-1695,2025-07-18,10:53,New Customer,Chatbot,Billing Issue,Low,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),11.71,48,Yes,4.0,2025-07-18
+QRY-1696,2025-02-16,17:40,Premium/VIP,Chatbot,Refund Request,High,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),8.15,8,No,3.0,2025-02-17
+QRY-1697,2025-11-07,11:00,New Customer,Email,Order Status,Critical,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),1.93,4,Yes,4.0,2025-11-07
+QRY-1698,2025-12-16,17:36,New Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1699,2025-05-21,11:54,Returning Customer,Live Chat,Billing Issue,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.98,4,Yes,3.0,2025-05-21
+QRY-1700,2025-08-07,18:43,Returning Customer,Chatbot,Billing Issue,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),9.5,8,No,2.0,2025-08-08
+QRY-1701,2025-04-25,08:17,Returning Customer,Chatbot,Feature Request,Medium,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),17.29,24,Yes,5.0,2025-04-26
+QRY-1702,2025-04-26,19:27,Returning Customer,Chatbot,Login/Account Access,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.3,8,Yes,5.0,2025-04-26
+QRY-1703,2025-11-17,13:53,Premium/VIP,Email,Refund Request,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),26.71,48,Yes,3.0,2025-11-18
+QRY-1704,2025-02-07,20:38,Returning Customer,Email,General Inquiry,High,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),8.2,8,No,4.0,2025-02-08
+QRY-1705,2025-03-07,08:58,Returning Customer,Email,General Inquiry,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),28.13,48,Yes,4.0,2025-03-08
+QRY-1706,2025-07-15,14:06,Returning Customer,Email,Feature Request,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),24.71,48,Yes,4.0,2025-07-16
+QRY-1707,2025-11-30,18:50,New Customer,Chatbot,Billing Issue,Medium,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),19.84,24,Yes,3.0,2025-12-01
+QRY-1708,2025-04-10,17:08,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),15.96,48,Yes,4.0,2025-04-11
+QRY-1709,2025-09-20,18:48,Returning Customer,Phone,Technical Bug,Low,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),29.72,48,Yes,5.0,2025-09-22
+QRY-1710,2025-01-05,16:37,Returning Customer,Email,Bot Misunderstanding,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),15.03,48,Yes,5.0,2025-01-06
+QRY-1711,2025-06-24,11:42,Returning Customer,Social Media,General Inquiry,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),14.19,24,Yes,4.0,2025-06-25
+QRY-1712,2025-06-03,14:21,Premium/VIP,Phone,Bot Misunderstanding,Low,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),19.03,48,Yes,3.0,2025-06-04
+QRY-1713,2025-06-19,20:47,Premium/VIP,Chatbot,Feature Request,Low,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),23.88,48,Yes,3.0,2025-06-20
+QRY-1714,2025-03-14,12:28,Returning Customer,Phone,Order Status,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.94,24,Yes,5.0,2025-03-14
+QRY-1715,2025-05-06,10:12,New Customer,Chatbot,Billing Issue,Low,Yes,Yes,A006,Arjun Mehta,Escalated,Pending Customer Response,,48,No,,
+QRY-1716,2025-06-23,11:19,Returning Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1717,2025-12-31,09:07,New Customer,Chatbot,Bot Misunderstanding,High,Yes,Yes,A005,Divya Nair,Closed,Resolved by Agent (After Bot Handoff),7.29,8,Yes,5.0,2025-12-31
+QRY-1718,2025-11-22,11:58,Premium/VIP,Email,Billing Issue,High,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),3.96,8,Yes,5.0,2025-11-22
+QRY-1719,2025-09-18,17:56,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,14.03,48,Yes,3.0,2025-09-19
+QRY-1720,2025-11-27,20:32,Returning Customer,Email,Technical Bug,Medium,No,No,A003,Megha Iyer,Reopened,Unresolved,,24,No,,
+QRY-1721,2025-05-18,17:25,Returning Customer,Phone,Billing Issue,Low,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,48,No,,
+QRY-1722,2025-10-20,10:59,Returning Customer,Chatbot,Technical Bug,Low,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),23.66,48,Yes,3.0,2025-10-21
+QRY-1723,2025-08-07,15:29,Returning Customer,Live Chat,Feature Request,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),14.95,24,Yes,4.0,2025-08-08
+QRY-1724,2025-02-08,13:57,Returning Customer,Email,Login/Account Access,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),41.36,48,Yes,4.0,2025-02-10
+QRY-1725,2025-04-13,13:12,Returning Customer,Live Chat,Technical Bug,Low,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),32.75,48,Yes,4.0,2025-04-14
+QRY-1726,2025-10-06,12:00,Premium/VIP,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,35.28,48,Yes,3.0,2025-10-07
+QRY-1727,2025-03-18,14:14,New Customer,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,17.64,24,Yes,2.0,2025-03-19
+QRY-1728,2025-08-25,13:50,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1729,2025-01-16,13:08,Returning Customer,Live Chat,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,20.23,48,Yes,4.0,2025-01-17
+QRY-1730,2025-12-20,16:19,New Customer,Email,Technical Bug,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,9.94,24,Yes,4.0,2025-12-21
+QRY-1731,2025-11-05,17:36,Returning Customer,Chatbot,Feature Request,Critical,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),4.88,4,No,4.0,2025-11-05
+QRY-1732,2025-06-05,09:10,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.36,24,Yes,4.0,2025-06-05
+QRY-1733,2025-07-17,12:13,Returning Customer,Email,Order Status,Low,No,No,A003,Megha Iyer,Escalated,Pending Customer Response,,48,No,,
+QRY-1734,2025-07-30,14:10,Returning Customer,Chatbot,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,39.17,48,Yes,4.0,2025-08-01
+QRY-1735,2025-12-30,18:30,Returning Customer,Phone,Bot Misunderstanding,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),12.26,24,Yes,5.0,2025-12-31
+QRY-1736,2025-03-15,15:04,Returning Customer,Chatbot,Feature Request,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,12.28,24,Yes,4.0,2025-03-16
+QRY-1737,2025-08-22,13:44,Returning Customer,Live Chat,Refund Request,Medium,Yes,Yes,A004,Sanjay Verma,Closed,Resolved by Agent (After Bot Handoff),23.2,24,Yes,3.0,2025-08-23
+QRY-1738,2025-08-23,14:58,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),22.67,24,Yes,3.0,2025-08-24
+QRY-1739,2025-02-04,19:46,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.15,8,Yes,4.0,2025-02-04
+QRY-1740,2025-06-16,14:28,Returning Customer,Email,Bot Misunderstanding,Low,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),32.32,48,Yes,4.0,2025-06-17
+QRY-1741,2025-04-10,14:02,New Customer,Live Chat,Billing Issue,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,25.45,48,Yes,5.0,2025-04-11
+QRY-1742,2025-10-08,18:15,Returning Customer,Live Chat,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,29.85,48,Yes,5.0,2025-10-10
+QRY-1743,2025-03-28,09:42,Returning Customer,Chatbot,Billing Issue,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,20.07,24,Yes,5.0,2025-03-29
+QRY-1744,2025-08-15,19:03,Premium/VIP,Live Chat,Escalation - Unresolved by Bot,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,11.99,24,Yes,5.0,2025-08-16
+QRY-1745,2025-04-14,11:23,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,14.92,48,Yes,4.0,2025-04-15
+QRY-1746,2025-04-23,09:51,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,15.28,24,Yes,5.0,2025-04-24
+QRY-1747,2025-08-08,09:14,New Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,22.01,48,Yes,4.0,2025-08-09
+QRY-1748,2025-02-03,18:52,New Customer,Chatbot,Refund Request,Medium,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),20.82,24,Yes,5.0,2025-02-04
+QRY-1749,2025-10-19,10:16,Returning Customer,Social Media,Login/Account Access,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),17.89,24,Yes,4.0,2025-10-20
+QRY-1750,2025-03-31,18:48,New Customer,Live Chat,Technical Bug,Critical,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),5.18,4,No,3.0,2025-03-31
+QRY-1751,2025-10-28,19:00,New Customer,Live Chat,Order Status,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,35.26,48,Yes,4.0,2025-10-30
+QRY-1752,2025-01-31,10:23,New Customer,Chatbot,General Inquiry,Low,Yes,Yes,A001,Riya Sharma,Reopened,Unresolved,,48,No,,
+QRY-1753,2025-06-18,10:17,Returning Customer,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,9.19,24,Yes,5.0,2025-06-18
+QRY-1754,2025-05-05,11:34,New Customer,Live Chat,Billing Issue,High,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,8,No,,
+QRY-1755,2025-09-24,13:11,Returning Customer,Chatbot,General Inquiry,Medium,Yes,Yes,A002,Karthik Rao,Escalated,Pending Customer Response,,24,No,,
+QRY-1756,2025-03-06,09:11,New Customer,Phone,Escalation - Unresolved by Bot,High,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),4.96,8,Yes,4.0,2025-03-06
+QRY-1757,2025-04-12,11:27,Returning Customer,Chatbot,Bot Misunderstanding,Medium,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),22.52,24,Yes,4.0,2025-04-13
+QRY-1758,2025-07-13,10:30,Returning Customer,Email,General Inquiry,Medium,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),18.28,24,Yes,4.0,2025-07-14
+QRY-1759,2025-07-15,14:54,Returning Customer,Phone,Login/Account Access,High,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),2.87,8,Yes,4.0,2025-07-15
+QRY-1760,2025-10-15,17:30,New Customer,Live Chat,Login/Account Access,Low,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),42.02,48,Yes,4.0,2025-10-17
+QRY-1761,2025-07-11,15:25,Returning Customer,Social Media,Feature Request,High,No,No,A004,Sanjay Verma,Resolved,Resolved by Agent (Direct),8.71,8,No,5.0,2025-07-12
+QRY-1762,2025-03-05,14:59,New Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,33.53,48,Yes,3.0,2025-03-07
+QRY-1763,2025-07-08,19:03,New Customer,Live Chat,Feature Request,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,4.2,8,Yes,5.0,2025-07-08
+QRY-1764,2025-03-17,12:38,New Customer,Chatbot,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.66,8,Yes,4.0,2025-03-17
+QRY-1765,2025-02-17,18:45,Premium/VIP,Email,Feature Request,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),19.77,24,Yes,3.0,2025-02-18
+QRY-1766,2025-09-14,16:42,Returning Customer,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,5.97,24,Yes,5.0,2025-09-14
+QRY-1767,2025-06-26,10:17,Returning Customer,Chatbot,Order Status,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.61,8,Yes,4.0,2025-06-26
+QRY-1768,2025-12-02,12:46,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,26.09,48,Yes,3.0,2025-12-03
+QRY-1769,2025-10-18,11:11,Returning Customer,Chatbot,Order Status,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,39.38,48,Yes,4.0,2025-10-20
+QRY-1770,2025-11-22,10:05,New Customer,Chatbot,Refund Request,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,25.2,48,Yes,4.0,2025-11-23
+QRY-1771,2025-02-21,08:03,Returning Customer,Chatbot,Refund Request,High,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),8.36,8,No,1.0,2025-02-21
+QRY-1772,2025-05-17,15:30,Returning Customer,Chatbot,Technical Bug,Medium,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,24,No,,
+QRY-1773,2025-12-07,14:24,Returning Customer,Phone,Billing Issue,Critical,No,No,A001,Riya Sharma,Closed,Resolved by Agent (Direct),2.49,4,Yes,3.0,2025-12-07
+QRY-1774,2025-03-13,08:38,Returning Customer,Chatbot,Login/Account Access,High,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),9.05,8,No,2.0,2025-03-13
+QRY-1775,2025-04-07,08:40,New Customer,Chatbot,Technical Bug,Low,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),27.0,48,Yes,4.0,2025-04-08
+QRY-1776,2025-07-24,19:39,Premium/VIP,Phone,Login/Account Access,Low,No,No,A004,Sanjay Verma,Escalated,Pending Customer Response,,48,No,,
+QRY-1777,2025-07-17,12:38,Premium/VIP,Phone,Order Status,Medium,No,No,A006,Arjun Mehta,In Progress,Unresolved,,24,No,,
+QRY-1778,2025-12-11,16:55,New Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,16.76,48,Yes,5.0,2025-12-12
+QRY-1779,2025-02-24,14:45,Premium/VIP,Phone,Billing Issue,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1780,2025-03-05,18:08,Returning Customer,Email,Escalation - Unresolved by Bot,Medium,No,No,A003,Megha Iyer,In Progress,Pending Customer Response,,24,No,,
+QRY-1781,2025-11-26,13:24,Premium/VIP,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.02,24,Yes,4.0,2025-11-26
+QRY-1782,2025-02-14,09:05,Returning Customer,Phone,Technical Bug,Medium,No,No,A001,Riya Sharma,Resolved,Resolved by Agent (Direct),6.29,24,Yes,3.0,2025-02-14
+QRY-1783,2025-06-09,08:37,Returning Customer,Chatbot,Escalation - Unresolved by Bot,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,41.62,48,Yes,5.0,2025-06-11
+QRY-1784,2025-12-06,17:37,Premium/VIP,Chatbot,Order Status,Low,Yes,Yes,A003,Megha Iyer,In Progress,Unresolved,,48,No,,
+QRY-1785,2025-12-15,15:09,Returning Customer,Live Chat,Refund Request,Low,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),22.53,48,Yes,3.0,2025-12-16
+QRY-1786,2025-12-28,17:30,Returning Customer,Live Chat,Order Status,Medium,Yes,Yes,A003,Megha Iyer,In Progress,Pending Customer Response,,24,No,,
+QRY-1787,2025-12-25,19:03,New Customer,Live Chat,Bot Misunderstanding,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,2.75,8,Yes,4.0,2025-12-25
+QRY-1788,2025-07-20,13:27,Returning Customer,Live Chat,General Inquiry,Critical,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,4,No,,
+QRY-1789,2025-12-25,16:25,Returning Customer,Live Chat,Login/Account Access,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,33.55,48,Yes,4.0,2025-12-27
+QRY-1790,2025-12-23,15:18,New Customer,Live Chat,Bot Misunderstanding,Low,Yes,Yes,A006,Arjun Mehta,Closed,Resolved by Agent (After Bot Handoff),37.13,48,Yes,4.0,2025-12-25
+QRY-1791,2025-12-14,20:54,Returning Customer,Social Media,Bot Misunderstanding,Medium,No,No,A002,Karthik Rao,Reopened,Pending Customer Response,,24,No,,
+QRY-1792,2025-01-27,09:32,Returning Customer,Social Media,Technical Bug,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),14.14,24,Yes,3.0,2025-01-27
+QRY-1793,2025-07-12,20:44,Returning Customer,Phone,Login/Account Access,High,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),4.8,8,Yes,4.0,2025-07-13
+QRY-1794,2025-03-01,09:07,New Customer,Phone,General Inquiry,Medium,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),14.31,24,Yes,4.0,2025-03-01
+QRY-1795,2025-04-03,14:30,Returning Customer,Chatbot,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,36.63,48,Yes,3.0,2025-04-05
+QRY-1796,2025-12-25,08:25,Returning Customer,Live Chat,Escalation - Unresolved by Bot,High,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),8.81,8,No,3.0,2025-12-25
+QRY-1797,2025-04-17,18:57,New Customer,Email,Login/Account Access,Low,No,No,A005,Divya Nair,Resolved,Resolved by Agent (Direct),19.31,48,Yes,4.0,2025-04-18
+QRY-1798,2025-10-22,11:41,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,26.22,48,Yes,3.0,2025-10-23
+QRY-1799,2025-12-03,08:15,Premium/VIP,Phone,Refund Request,Low,No,No,A003,Megha Iyer,Closed,Resolved by Agent (Direct),24.02,48,Yes,4.0,2025-12-04
+QRY-1800,2025-12-22,13:33,Returning Customer,Email,Technical Bug,Medium,No,No,A006,Arjun Mehta,Resolved,Resolved by Agent (Direct),8.27,24,Yes,4.0,2025-12-22
+QRY-1801,2025-03-10,17:35,Returning Customer,Chatbot,Order Status,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),11.59,24,Yes,5.0,2025-03-11
+QRY-1802,2025-03-25,14:29,Premium/VIP,Live Chat,Login/Account Access,High,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),5.11,8,Yes,5.0,2025-03-25
+QRY-1803,2025-04-09,19:23,New Customer,Chatbot,Escalation - Unresolved by Bot,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),24.35,24,No,3.0,2025-04-10
+QRY-1804,2025-05-19,09:34,Returning Customer,Chatbot,Login/Account Access,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,10.0,24,Yes,5.0,2025-05-19
+QRY-1805,2025-01-06,09:24,Premium/VIP,Chatbot,Order Status,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,19.76,24,Yes,4.0,2025-01-07
+QRY-1806,2025-09-08,09:33,Returning Customer,Phone,Technical Bug,Medium,Yes,Yes,A005,Divya Nair,In Progress,Pending Customer Response,,24,No,,
+QRY-1807,2025-06-26,20:47,Returning Customer,Phone,Escalation - Unresolved by Bot,Medium,Yes,Yes,A005,Divya Nair,Resolved,Resolved by Agent (After Bot Handoff),16.24,24,Yes,4.0,2025-06-27
+QRY-1808,2025-05-17,08:58,Returning Customer,Chatbot,Technical Bug,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,11.9,24,Yes,5.0,2025-05-17
+QRY-1809,2025-08-28,16:18,Returning Customer,Email,Refund Request,Critical,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,4,No,,
+QRY-1810,2025-07-28,20:20,New Customer,Chatbot,Login/Account Access,Medium,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),8.03,24,Yes,3.0,2025-07-29
+QRY-1811,2025-01-06,14:43,Returning Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,7.99,8,Yes,4.0,2025-01-06
+QRY-1812,2025-07-27,08:39,Returning Customer,Live Chat,Order Status,High,Yes,Yes,A006,Arjun Mehta,Reopened,Pending Customer Response,,8,No,,
+QRY-1813,2025-11-07,15:10,Returning Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),11.46,8,No,3.0,2025-11-08
+QRY-1814,2025-02-27,13:58,Premium/VIP,Phone,Order Status,High,Yes,Yes,A003,Megha Iyer,Closed,Resolved by Agent (After Bot Handoff),6.13,8,Yes,4.0,2025-02-27
+QRY-1815,2025-10-19,14:13,Returning Customer,Social Media,Refund Request,High,No,No,A001,Riya Sharma,In Progress,Pending Customer Response,,8,No,,
+QRY-1816,2025-07-02,08:39,New Customer,Chatbot,General Inquiry,Low,Yes,Yes,A006,Arjun Mehta,Resolved,Resolved by Agent (After Bot Handoff),23.76,48,Yes,3.0,2025-07-03
+QRY-1817,2025-09-21,10:26,Returning Customer,Chatbot,Login/Account Access,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),7.45,8,Yes,4.0,2025-09-21
+QRY-1818,2025-08-08,10:34,Returning Customer,Chatbot,Refund Request,Low,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),37.9,48,Yes,4.0,2025-08-10
+QRY-1819,2025-02-26,11:18,Returning Customer,Chatbot,Billing Issue,Low,Yes,Yes,A001,Riya Sharma,Resolved,Resolved by Agent (After Bot Handoff),18.16,48,Yes,3.0,2025-02-27
+QRY-1820,2025-12-07,12:07,Returning Customer,Email,Feature Request,Medium,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,24,No,,
+QRY-1821,2025-09-14,19:59,Returning Customer,Social Media,Feature Request,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,35.63,48,Yes,4.0,2025-09-16
+QRY-1822,2025-11-02,19:00,New Customer,Chatbot,Feature Request,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),9.74,24,Yes,3.0,2025-11-03
+QRY-1823,2025-05-08,12:49,New Customer,Social Media,Login/Account Access,High,Yes,No,N/A,N/A,Closed,Resolved by Bot,7.43,8,Yes,4.0,2025-05-08
+QRY-1824,2025-10-30,18:40,New Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Closed,Resolved by Bot,23.35,48,Yes,4.0,2025-10-31
+QRY-1825,2025-02-16,08:24,Premium/VIP,Live Chat,Feature Request,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.63,24,Yes,4.0,2025-02-16
+QRY-1826,2025-05-18,13:17,Premium/VIP,Chatbot,Technical Bug,Medium,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),7.94,24,Yes,3.0,2025-05-18
+QRY-1827,2025-04-19,12:30,New Customer,Chatbot,Refund Request,High,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),6.79,8,Yes,4.0,2025-04-19
+QRY-1828,2025-03-08,13:23,Returning Customer,Email,Technical Bug,Medium,No,No,A002,Karthik Rao,Resolved,Resolved by Agent (Direct),7.78,24,Yes,4.0,2025-03-08
+QRY-1829,2025-02-24,10:40,Premium/VIP,Social Media,Login/Account Access,Low,Yes,No,N/A,N/A,Escalated,Pending Customer Response,,48,No,,
+QRY-1830,2025-11-13,13:19,Returning Customer,Chatbot,General Inquiry,Critical,Yes,Yes,A001,Riya Sharma,Closed,Resolved by Agent (After Bot Handoff),4.73,4,No,4.0,2025-11-13
+QRY-1831,2025-10-14,13:57,Premium/VIP,Live Chat,Technical Bug,Medium,Yes,No,N/A,N/A,Reopened,Pending Customer Response,,24,No,,
+QRY-1832,2025-03-27,17:17,New Customer,Social Media,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,25.82,48,Yes,3.0,2025-03-28
+QRY-1833,2025-09-20,09:10,Returning Customer,Chatbot,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,3.09,8,Yes,3.0,2025-09-20
+QRY-1834,2025-01-05,20:32,New Customer,Live Chat,General Inquiry,Medium,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.83,24,Yes,4.0,2025-01-06
+QRY-1835,2025-04-25,08:34,Premium/VIP,Email,Order Status,Low,No,No,A003,Megha Iyer,In Progress,Pending Customer Response,,48,No,,
+QRY-1836,2025-04-18,16:07,Premium/VIP,Email,Billing Issue,Medium,Yes,No,N/A,N/A,Closed,Resolved by Bot,13.89,24,Yes,3.0,2025-04-19
+QRY-1837,2025-06-16,08:40,Premium/VIP,Chatbot,Billing Issue,High,Yes,Yes,A002,Karthik Rao,Closed,Resolved by Agent (After Bot Handoff),4.71,8,Yes,4.0,2025-06-16
+QRY-1838,2025-10-26,09:46,Returning Customer,Chatbot,Feature Request,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,7.48,8,Yes,4.0,2025-10-26
+QRY-1839,2025-07-22,10:28,New Customer,Chatbot,Order Status,Medium,Yes,Yes,A004,Sanjay Verma,Resolved,Resolved by Agent (After Bot Handoff),10.27,24,Yes,5.0,2025-07-22
+QRY-1840,2025-04-01,11:36,New Customer,Chatbot,General Inquiry,High,Yes,Yes,A003,Megha Iyer,Resolved,Resolved by Agent (After Bot Handoff),5.88,8,Yes,3.0,2025-04-01
+QRY-1841,2025-02-06,14:15,New Customer,Social Media,General Inquiry,High,Yes,No,N/A,N/A,Resolved,Resolved by Bot,1.68,8,Yes,4.0,2025-02-06
+QRY-1842,2025-07-16,08:07,New Customer,Email,Billing Issue,High,No,No,A002,Karthik Rao,Escalated,Pending Customer Response,,8,No,,
+QRY-1843,2025-11-04,08:50,Returning Customer,Chatbot,Billing Issue,Critical,Yes,No,N/A,N/A,Resolved,Resolved by Bot,0.83,4,Yes,4.0,2025-11-04
+QRY-1844,2025-03-25,12:21,Returning Customer,Chatbot,General Inquiry,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,8.76,48,Yes,3.0,2025-03-25
+QRY-1845,2025-10-06,12:06,New Customer,Chatbot,Escalation - Unresolved by Bot,High,Yes,Yes,A002,Karthik Rao,Resolved,Resolved by Agent (After Bot Handoff),7.68,8,Yes,3.0,2025-10-06
+QRY-1846,2025-12-17,14:43,New Customer,Social Media,Login/Account Access,Medium,No,No,A003,Megha Iyer,Resolved,Resolved by Agent (Direct),15.08,24,Yes,4.0,2025-12-18
+QRY-1847,2025-02-13,08:38,Returning Customer,Email,Bot Misunderstanding,Low,No,No,A006,Arjun Mehta,Closed,Resolved by Agent (Direct),40.15,48,Yes,4.0,2025-02-15
+QRY-1848,2025-02-23,12:58,Returning Customer,Phone,General Inquiry,Medium,No,No,A006,Arjun Mehta,Escalated,Pending Customer Response,,24,No,,
+QRY-1849,2025-03-18,20:41,Returning Customer,Chatbot,Bot Misunderstanding,Low,Yes,No,N/A,N/A,Resolved,Resolved by Bot,12.07,48,Yes,4.0,2025-03-19
+QRY-1850,2025-05-23,10:05,Returning Customer,Chatbot,Technical Bug,Critical,Yes,Yes,A003,Megha Iyer,Reopened,Unresolved,,4,No,,
